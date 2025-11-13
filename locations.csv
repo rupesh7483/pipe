@@ -1,0 +1,1546 @@
+location_id,country,state,city,postal_code
+1, uk ,Haryana,Manchester,25795
+2,UK,West Bengal,Edinburgh,231932
+3, UK ,Delhi,Seattle,465838
+4,UK,, MUMBAI ,86820
+5,uk,HARYANA,Bengaluru,154886
+6,India,Delhi,Chennai,16265
+7,USA,Texas,Austin,621430
+8,India,England,  LEEDS  ,187498
+9,India,ENGLAND,bengaluru,999159
+10,USA,SCOTLAND,London,275203
+11,India,England,  MANCHESTER  ,70263
+12,  USA  , WEST BENGAL ,Bangalore,378167
+13,India,,Pune,141090
+14,  uk  ,Maharashtra,Austin,429365
+15,UK, WEST BENGAL  ,Manchester,164820
+16,USA,California,Edinburgh,10769
+17,India,Texas,KOLKATA,69735
+18,USA,Uttar Pradesh,Edinburgh,72955
+19,UK,Telangana,Manchester,427069
+20,India,Washington,Bangalore,77969
+21,India,uttar pradesh,Austin,891743
+22,UK,  new york  ,  leeds ,203355
+23,uk,  scotland  ,Manchester,335796
+24,INDIA,Karnataka,New York,314176
+25,UK,California,  AUSTIN  ,284779
+26,India,Uttar Pradesh,Gurugram,447449
+27,India,Maharashtra,Glasgow,521909
+28,India,England,San Francisco,81932
+29,USA,Maharashtra,LONDON,358795
+30,India,West Bengal,Austin,586232
+31,UK,West Bengal,New York,600186
+32,USA,KARNATAKA,Hyderabad,256730
+33,USA,Karnataka,Kolkata,94478
+34,UK,England,Mumbai,484681
+35,usa,New York,  CHENNAI  ,28431
+36,UK,California,Kolkata,754811
+37,UK,Washington,LEEDS,627035
+38,India,Haryana,New York,748143
+39,India,Karnataka,Hyderabad,552366
+40,India,Scotland, BIRMINGHAM ,165725
+41,INDIA,California,Leeds,94654
+42,UK,,Noida,45773
+43,UK,Washington,New York,77435
+44,UK,  west bengal  ,Leeds,419030
+45,India,Scotland,Chennai,428947
+46,India,England,Birmingham,655839
+47,UK,California,Pune,373538
+48,UK,  MAHARASHTRA ,London,431236
+49,USA,Delhi,Pune,628178
+50,usa, telangana  ,Edinburgh,665894
+51,UK,Maharashtra,Pune,589492
+52,UK,Karnataka,Bangalore,356840
+53,UK,Scotland,Hyderabad,90038
+54,UK,Maharashtra,Delhi,449457
+55,india,West Bengal,Hyderabad,20627
+56,UK,New York,London,18792
+57,UK,Tamil Nadu,Manchester,83969
+58,INDIA,Karnataka,PUNE,53001
+59,USA,Karnataka,Pune,831912
+60,India,Uttar Pradesh,London,517113
+61, INDIA ,West Bengal,Bengaluru,168148
+62,UK,England,Manchester,33483
+63,uk,Tamil Nadu,BIRMINGHAM,58555
+64,India,Tamil Nadu,Austin,356508
+65,UK,tamil nadu, gurugram ,27159
+66,UK,Haryana,Austin,90077
+67,UK,Uttar Pradesh,Austin,922352
+68,USA,New York,Birmingham,77121
+69, USA ,England,New York,824839
+70, india  ,Uttar Pradesh,LONDON,99475
+71,India,Delhi,MUMBAI,905889
+72,USA,tamil nadu,Hyderabad,559773
+73,India,California,Seattle,87189
+74,UK,Texas,Chennai,864469
+75,UK,Haryana,Bangalore,88953
+76,India,California,Birmingham,415139
+77,  USA  ,Telangana,Austin,50757
+78,USA,Texas,Leeds,371836
+79,India,Haryana,San Francisco,538974
+80, UK ,Tamil Nadu,Bengaluru,82409
+81,  INDIA  ,,Birmingham,81211
+82,India,Tamil Nadu,Chennai,296769
+83,India,Texas,London,661353
+84,uk,  TEXAS  ,Leeds,323165
+85,India,Scotland,Edinburgh,42606
+86,  INDIA ,Karnataka,New York,21534
+87,India,,Seattle,50397
+88,USA,Karnataka, kolkata  ,882038
+89,USA,Telangana,delhi,453531
+90,UK, ENGLAND  ,hyderabad,363160
+91,UK,Telangana,Noida,99789
+92,USA,Karnataka,Kolkata,65591
+93,UK,west bengal,  BIRMINGHAM ,320884
+94,India,Scotland,Bangalore,123247
+95,INDIA,Washington,Pune,124300
+96, uk ,Telangana,Glasgow,567281
+97, uk ,England,London,707086
+98,uk,,Gurugram,19268
+99,USA,Karnataka,Glasgow,96807
+100,India,Uttar Pradesh,Leeds,374329
+101,USA,England,Gurugram,73704
+102, usa ,Haryana,Kolkata,842139
+103,USA,KARNATAKA,Glasgow,49099
+104,UK,England,Seattle,18571
+105,India,West Bengal,  gurugram  ,616588
+106,UK,Washington, PUNE ,48044
+107,USA,Washington,Austin,937646
+108,India,New York,Manchester,71228
+109,India,  new york ,Mumbai,476896
+110,UK,washington,Birmingham,148984
+111,UK,Maharashtra,Leeds,402918
+112,UK,Uttar Pradesh,Seattle,364712
+113,UK,  delhi  ,Glasgow,220151
+114,USA,Texas,Austin,72592
+115,India,,Manchester,233767
+116,India,England,Austin,748663
+117,India,,Chennai,803550
+118,India,Tamil Nadu,Manchester,15258
+119,UK,England,Chennai,97538
+120,USA,Uttar Pradesh,Birmingham,401648
+121,UK,  UTTAR PRADESH  ,Pune,788519
+122,UK,Haryana,London,23986
+123, INDIA  ,England,Hyderabad,71858
+124,India,West Bengal,New York,22666
+125,USA,Scotland,Pune,48660
+126,UK, washington , AUSTIN ,234633
+127,India,Washington,New York,388998
+128,USA,Uttar Pradesh,New York,950937
+129,India,Maharashtra,MANCHESTER,728776
+130,India,California,austin,807611
+131,India,Karnataka,  delhi ,384806
+132,India,Scotland,Bangalore,894824
+133,uk,California,Glasgow,130535
+134,USA,West Bengal,London,475713
+135,uk,Delhi,Seattle,938688
+136,India,Telangana,EDINBURGH,451279
+137,india,Maharashtra,London,921654
+138,USA,Tamil Nadu,Chennai,701661
+139,UK,England,san francisco,747972
+140, usa  ,Karnataka,Seattle,589570
+141, india ,,Seattle,556551
+142,India,England,Bangalore,373109
+143,USA,Washington,London,34538
+144,India,Maharashtra,Mumbai,994498
+145,USA,Scotland,Bengaluru,301664
+146,UK,Texas,Kolkata,591234
+147,UK,Washington,Pune,999684
+148,  india ,Maharashtra,mumbai,239182
+149,India, tamil nadu ,Bangalore,89309
+150,USA,Tamil Nadu,BIRMINGHAM,37266
+151,USA,california,Pune,284064
+152, uk  ,Uttar Pradesh,LEEDS,92948
+153,India,Washington,Gurugram,723094
+154,UK,haryana,Glasgow,997421
+155,UK,Washington,Leeds,715270
+156,India,Maharashtra,Seattle,745914
+157,India, new york  ,Manchester,219176
+158,USA,England,Bengaluru,318126
+159,UK,  new york ,Hyderabad,318969
+160,UK,WEST BENGAL,Birmingham,33419
+161,UK,England,noida,60636
+162,USA,California,  KOLKATA  ,353618
+163,UK,washington, hyderabad  ,60015
+164, india  ,England,SEATTLE,872838
+165,USA,Washington,Noida,222096
+166,India,Karnataka,PUNE,731347
+167,India,CALIFORNIA,Gurugram,285340
+168,UK,Uttar Pradesh,Birmingham,210687
+169,USA,Maharashtra,Pune,97939
+170,USA,Texas,San Francisco,28141
+171,UK,Texas,AUSTIN,835716
+172,UK,Uttar Pradesh,Bengaluru,81910
+173,UK,Scotland,Glasgow,298286
+174,India, tamil nadu ,Gurugram,873290
+175,India,Washington,Chennai,874684
+176,India,scotland,Austin,264899
+177, INDIA  ,California,Birmingham,424767
+178,USA, california  ,Chennai,91734
+179, uk ,Haryana,Hyderabad,961882
+180,UK,Washington,Leeds,32299
+181,India,Maharashtra,Leeds,143585
+182,india,Maharashtra,Bengaluru,74044
+183,India,Haryana,Edinburgh,542296
+184,India,Haryana,  hyderabad  ,209556
+185,USA,Delhi,New York,626981
+186,UK,Tamil Nadu,Delhi,981691
+187,USA,Haryana,Birmingham,867595
+188,UK,UTTAR PRADESH,Hyderabad,300235
+189,USA,Texas,GLASGOW,35939
+190,UK,Uttar Pradesh,Chennai,252906
+191,India,haryana,Noida,642335
+192,USA,West Bengal,Delhi,388249
+193,India,England,San Francisco,175766
+194,USA,  california ,San Francisco,25707
+195,UK,california,London,31976
+196,India,TEXAS,San Francisco,668550
+197,India,Karnataka,London,33776
+198,India,New York,san francisco,40080
+199,USA,New York,Bengaluru,76842
+200,INDIA,Karnataka,Bengaluru,554589
+201,UK,California,Hyderabad,237848
+202,USA,California,Manchester,717075
+203,UK,ENGLAND,leeds,227948
+204,India,New York,leeds,679304
+205,USA,  delhi ,Pune,502690
+206,UK,Washington,Seattle,599046
+207,India,England,New York,68053
+208,UK, washington , BENGALURU ,121959
+209,India,Texas,Bengaluru,15530
+210,USA,  haryana  ,new york,13748
+211,USA,TELANGANA,Gurugram,328576
+212,UK,Haryana,Manchester,637833
+213,UK,West Bengal,Bangalore,76199
+214,USA,Karnataka,Edinburgh,44766
+215,USA,haryana,Delhi,435674
+216,USA,Delhi,SEATTLE,979989
+217,UK,Delhi,Hyderabad,71087
+218, UK  , new york  ,Glasgow,693128
+219,UK,Uttar Pradesh,Edinburgh,218451
+220,INDIA,Telangana,Mumbai,547600
+221,  INDIA  ,Haryana,mumbai,937437
+222,USA,Haryana,Birmingham,539792
+223,USA,West Bengal,noida,139353
+224,India,Karnataka,Leeds,72003
+225,UK,Tamil Nadu,Leeds,314283
+226,USA, telangana ,Bengaluru,414877
+227,India,,Bangalore,165318
+228, UK ,SCOTLAND,San Francisco,99474
+229,india, texas  ,Austin,516880
+230,India,Karnataka,Birmingham,691460
+231,USA,Tamil Nadu,New York,95616
+232,India,tamil nadu,Bangalore,881239
+233,UK,  TAMIL NADU ,gurugram,193264
+234,India,Texas, SAN FRANCISCO ,870746
+235,India,Scotland,Austin,36736
+236,USA,, GURUGRAM ,10854
+237,USA,New York,Manchester,452228
+238,uk,Scotland,Bengaluru,531839
+239,india,Telangana,San Francisco,17392
+240,UK,new york, GURUGRAM  ,417824
+241,UK,New York,Birmingham,357426
+242,USA,delhi,Mumbai,56717
+243,UK,New York,Edinburgh,97092
+244,UK,Telangana,Pune,937291
+245,India,TAMIL NADU,glasgow,225657
+246,usa,California,Seattle,335167
+247,USA, SCOTLAND ,Mumbai,781669
+248,usa,Maharashtra,Bangalore,580671
+249,UK,Tamil Nadu, london ,819094
+250,UK,California,  leeds ,170467
+251,USA,England,Edinburgh,283734
+252,UK,Uttar Pradesh,EDINBURGH,722794
+253,USA,Haryana,Edinburgh,209751
+254,India,Texas,San Francisco,481050
+255,USA,Telangana,Bengaluru,911774
+256,USA,West Bengal,San Francisco,792517
+257,UK,Uttar Pradesh, pune ,77863
+258,India,England,Birmingham,468452
+259,USA,England,Austin,206081
+260,USA, NEW YORK ,Edinburgh,75733
+261,UK,Delhi,  GURUGRAM  ,713333
+262,USA,California,Kolkata,658986
+263,UK, telangana ,Leeds,210078
+264,India,Uttar Pradesh,Chennai,967055
+265,USA,Texas,Edinburgh,122671
+266,India,Uttar Pradesh,New York,518400
+267,UK,Tamil Nadu,Birmingham,455528
+268,USA,New York,chennai,710490
+269,India,,Bangalore,151663
+270,USA,,Delhi,25708
+271,USA,Delhi,Delhi,978338
+272,USA,Uttar Pradesh,SAN FRANCISCO,411955
+273,UK,Uttar Pradesh,London,233883
+274,UK,California,San Francisco,418394
+275,USA,Haryana,Glasgow,212547
+276,USA,West Bengal,Edinburgh,659042
+277, INDIA ,Delhi,SAN FRANCISCO,21411
+278,India,England,Bangalore,12911
+279,USA, texas  ,Bengaluru,314835
+280,UK,England,Gurugram,501896
+281,India,tamil nadu,Delhi,94896
+282,USA,England,San Francisco,577095
+283,India,Texas,Seattle,171295
+284,UK, karnataka ,Hyderabad,843974
+285, USA  ,West Bengal,Bengaluru,987121
+286,India, UTTAR PRADESH  ,Mumbai,373255
+287,UK,Uttar Pradesh,  LEEDS ,47504
+288,USA,California,  BENGALURU ,757162
+289,India,  new york  ,San Francisco,108155
+290,USA,Karnataka,GURUGRAM,83656
+291, USA ,Washington, pune  ,925816
+292,India,California,Delhi,474705
+293,USA,Karnataka,Gurugram,671542
+294,USA,California,New York,908350
+295,UK,Telangana,Birmingham,710269
+296,UK, WASHINGTON ,Edinburgh,654594
+297,USA,Delhi, mumbai ,247718
+298,UK,Haryana,Leeds,408987
+299,USA,Uttar Pradesh,New York,745263
+300,India,california,Austin,26371
+301,uk,,Gurugram,87371
+302,USA,Scotland,Edinburgh,473616
+303,India,New York,Leeds,757409
+304,  UK  ,Scotland,Chennai,786976
+305,India,New York,Bangalore,465871
+306,UK,West Bengal,Noida,30932
+307, USA  ,NEW YORK,Birmingham,217796
+308,India,CALIFORNIA,Manchester,39855
+309, UK ,England,Mumbai,71434
+310,USA,Delhi,edinburgh,798376
+311,UK,Scotland,Birmingham,369544
+312,usa,Delhi,Birmingham,480002
+313,USA,Uttar Pradesh,San Francisco,798002
+314,USA,England,Birmingham,25151
+315,  UK ,,Manchester,690978
+316,India,West Bengal,Glasgow,14499
+317,UK,New York,Glasgow,630583
+318,UK,WEST BENGAL,Delhi,488215
+319,India,Telangana,Delhi,69040
+320,UK,Telangana,Gurugram,898615
+321,  uk  ,Uttar Pradesh,Kolkata,522515
+322,India,California,Seattle,768234
+323,USA,Texas,New York,42711
+324,USA,Telangana,  MUMBAI ,891971
+325,USA,Uttar Pradesh,  glasgow  ,63351
+326,USA,Scotland,Austin,616349
+327,India,California,Manchester,803714
+328,USA,West Bengal, SEATTLE  ,757917
+329,USA,Telangana,Mumbai,924792
+330,USA,delhi,Birmingham,837378
+331, UK  ,Telangana,Mumbai,12200
+332,UK,, GURUGRAM  ,867836
+333,India,Telangana,Delhi,802335
+334,UK,Telangana,Noida,907789
+335,INDIA,Scotland,  noida ,743409
+336,UK,New York,Kolkata,177505
+337,India,england,New York,102869
+338,UK,Washington,Seattle,881474
+339,usa,Karnataka,Glasgow,554351
+340,India,California,Bengaluru,412252
+341,USA,,Birmingham,48467
+342,UK,New York,Chennai,909760
+343,India,New York,Gurugram,977844
+344,India,west bengal,Delhi,580047
+345,India,Uttar Pradesh,Birmingham,13987
+346,India, new york  ,Leeds,68871
+347,UK,Uttar Pradesh,London,32399
+348,UK,england,Mumbai,56214
+349,USA,West Bengal,Delhi,710704
+350,India,KARNATAKA,Austin,956703
+351,India,,London,54064
+352,UK,Scotland,Bengaluru,356687
+353,India,California,Glasgow,825451
+354,USA,Delhi,Kolkata,207450
+355,USA,New York,Bengaluru,271890
+356,UK,,New York,55525
+357,India,Telangana,Austin,381974
+358,USA,England,Seattle,500109
+359,UK,Scotland,Leeds,216381
+360,USA,WEST BENGAL,glasgow,573125
+361,USA,Telangana,Chennai,671621
+362,USA,Texas,San Francisco,234508
+363,UK,Telangana,Edinburgh,829650
+364,USA,Scotland,Glasgow,962645
+365,UK,Tamil Nadu,Seattle,499111
+366,USA,  texas ,  SEATTLE  ,250810
+367,usa,Scotland,KOLKATA,392890
+368,USA,,Bangalore,673665
+369,UK,England,Edinburgh,58404
+370,UK,Delhi, hyderabad ,940477
+371,USA, NEW YORK  ,Kolkata,49790
+372,India,West Bengal,Mumbai,15600
+373,UK,Maharashtra,New York,850020
+374,India,Haryana,Hyderabad,979611
+375, usa  ,Haryana,Austin,271836
+376,UK,England,PUNE,829903
+377,India,Karnataka,Seattle,145714
+378,USA,Haryana,  DELHI ,727234
+379,UK,new york,Edinburgh,996048
+380,India,Tamil Nadu,Kolkata,730271
+381,UK,Delhi,Birmingham,566960
+382,USA,Washington,London,66491
+383,UK,England,Bengaluru,224123
+384,USA,Maharashtra,LONDON,405628
+385,India,Delhi,Birmingham,182989
+386,India,Tamil Nadu,Glasgow,46212
+387,USA,Washington,London,929957
+388,uk,Haryana,Bangalore,57202
+389,UK,New York,Kolkata,787995
+390,  USA ,Scotland,London,73208
+391,USA,  MAHARASHTRA  ,Kolkata,920260
+392,usa,New York,Hyderabad,511927
+393,INDIA,Delhi,Hyderabad,13420
+394,UK,England,Austin,10301
+395,USA,Haryana,Hyderabad,538452
+396,India,California,Pune,215294
+397,UK, uttar pradesh  ,Bangalore,559451
+398,USA,Texas,Hyderabad,64240
+399,USA,Maharashtra,Leeds,75726
+400,UK,UTTAR PRADESH,Mumbai,241564
+401,India,california,Delhi,16102
+402,USA,  maharashtra  ,Austin,805696
+403,USA,Telangana,LEEDS,218015
+404,USA,Delhi,Birmingham,95314
+405,USA,  tamil nadu  ,San Francisco,354079
+406,India,Scotland,Hyderabad,36641
+407,  USA  ,,BIRMINGHAM,789944
+408,India,Delhi,London,788105
+409,UK,Tamil Nadu,Seattle,613758
+410,India,Texas,SEATTLE,465890
+411,UK,New York,Chennai,545101
+412,India,Washington,London,136631
+413,UK,New York,mumbai,866577
+414,USA,Washington,london,172991
+415,India,Delhi,Hyderabad,104014
+416,USA,West Bengal,EDINBURGH,373237
+417,India, ENGLAND  ,  seattle ,118070
+418,UK,karnataka,London,922209
+419,UK,Haryana,Delhi,156958
+420,India,california,Leeds,182074
+421,UK,West Bengal,Bangalore,20729
+422,USA,England,Birmingham,55017
+423,India,Delhi,Pune,76320
+424,  uk ,  ENGLAND  ,Kolkata,37751
+425,india,  telangana ,edinburgh,88069
+426,UK,delhi,Gurugram,64748
+427,USA,England, GURUGRAM  ,15801
+428,USA,England,Delhi,250262
+429,USA,Delhi,Mumbai,542905
+430,USA,Texas,Pune,60993
+431,USA,Delhi,Hyderabad,653880
+432,USA,  SCOTLAND  ,Bangalore,897079
+433,India,Delhi,Pune,764076
+434,India, WEST BENGAL ,San Francisco,319963
+435,UK,Maharashtra,Delhi,580761
+436,USA,Tamil Nadu,Leeds,348710
+437,UK, TEXAS  , AUSTIN ,320984
+438,  usa  ,Uttar Pradesh,Seattle,997059
+439,UK,England,Bengaluru,80316
+440,India,Haryana,London,882355
+441,usa,ENGLAND,Noida,364512
+442,UK,  tamil nadu ,  new york ,87575
+443,India,Telangana,Leeds,16655
+444,USA,Delhi,glasgow,337549
+445,USA,scotland,Seattle,694319
+446,  india ,Uttar Pradesh,Chennai,86429
+447,India,West Bengal,San Francisco,584299
+448,UK, karnataka  ,MANCHESTER,712210
+449,UK,Uttar Pradesh,London,548982
+450,UK,Delhi,Gurugram,224046
+451,UK,Tamil Nadu,Bengaluru,506619
+452,USA,Karnataka,Edinburgh,132097
+453,USA,California,Pune,766326
+454, USA  ,Delhi,Austin,749150
+455,India,delhi, EDINBURGH ,62921
+456,USA,Telangana,Seattle,805086
+457,UK,Telangana,Bangalore,750429
+458,USA,haryana,Edinburgh,805660
+459,India,Uttar Pradesh,London,384821
+460,USA,Karnataka,SAN FRANCISCO,155609
+461,INDIA,New York,Bangalore,327897
+462,UK,West Bengal,Austin,131024
+463,UK,Tamil Nadu,Kolkata,170313
+464,India,Maharashtra,Gurugram,63006
+465,India,west bengal,San Francisco,25338
+466,India,England,Delhi,78027
+467, uk  ,Karnataka,Gurugram,90135
+468,  india ,Tamil Nadu,Gurugram,29508
+469,UK,  ENGLAND  ,Seattle,351451
+470,India,,Hyderabad,103051
+471,India,Karnataka,BENGALURU,804107
+472,  UK ,West Bengal,Bangalore,97142
+473,USA,California,Chennai,97235
+474,uk,Telangana,chennai,64021
+475,UK,California,Delhi,821772
+476,UK,Texas,Mumbai,289407
+477,India,Scotland,London,66179
+478,USA,Scotland,Delhi,562894
+479,India,Maharashtra,Hyderabad,90738
+480,USA,West Bengal,Kolkata,49734
+481,india,Delhi,London,827975
+482,UK, west bengal ,Delhi,173523
+483,UK,New York, manchester  ,27019
+484,USA,,London,970045
+485,usa,Haryana,Edinburgh,322866
+486,UK,Washington,Chennai,186672
+487,UK,Scotland,MANCHESTER,698135
+488,India,California,Kolkata,444894
+489,India,England,Chennai,89634
+490,USA,New York,Hyderabad,128251
+491,UK,Uttar Pradesh,London,727769
+492,USA, maharashtra ,Kolkata,474710
+493,UK, SCOTLAND  ,Edinburgh,35945
+494,  INDIA ,, SAN FRANCISCO ,42217
+495,uk,New York,Bengaluru,108308
+496,UK,DELHI,New York,15949
+497,USA,Karnataka,Austin,61990
+498, UK ,Telangana,New York,494366
+499,India,  scotland  ,Kolkata,99480
+500,India,England,glasgow,200235
+501,USA,Scotland,Pune,84740
+502,  USA , CALIFORNIA ,glasgow,478496
+503,UK,,New York,76617
+504,UK,California,Manchester,850201
+505,India,Telangana,New York,903328
+506,USA,Telangana,Seattle,56175
+507,usa,Tamil Nadu,Gurugram,763165
+508,usa,California,Bangalore,15237
+509,India,Maharashtra,New York,120056
+510,India,New York,Bengaluru,276615
+511,USA,West Bengal,Chennai,287628
+512,USA,Uttar Pradesh,London,738836
+513,USA,Tamil Nadu,Chennai,473632
+514,UK,California,Edinburgh,234415
+515, india  ,Haryana,hyderabad,23500
+516,USA,California,Seattle,63222
+517,USA,West Bengal,Glasgow,653663
+518,USA,Haryana,Mumbai,765022
+519,  UK  ,Haryana,Delhi,641252
+520,India,Uttar Pradesh,Hyderabad,737717
+521,UK,Uttar Pradesh,Noida,352764
+522,India,,Birmingham,814998
+523,USA,New York,Seattle,566882
+524,India,Uttar Pradesh,Austin,840427
+525,USA,Texas,mumbai,612153
+526,UK,West Bengal,Chennai,167215
+527,UK, UTTAR PRADESH ,Delhi,79042
+528,India,  delhi ,Seattle,244356
+529,UK,England,Bengaluru,303861
+530,USA,Texas,MANCHESTER,94664
+531,UK,California,Birmingham,71389
+532,UK,New York,Kolkata,19435
+533,India,  TAMIL NADU  ,  HYDERABAD ,547556
+534,  usa ,New York,Birmingham,799438
+535,USA,Delhi,London,965264
+536,India,Maharashtra, DELHI  ,61293
+537,USA,New York,Austin,178781
+538,USA,  TEXAS , edinburgh  ,70403
+539,UK,New York,Pune,260196
+540,USA,Karnataka, SAN FRANCISCO ,53919
+541,India,New York,Bangalore,864121
+542,India,  england  ,Bengaluru,45247
+543,India,scotland,  bangalore  ,221172
+544,USA,Scotland,Manchester,456902
+545,UK,Karnataka,Edinburgh,72752
+546, INDIA ,Washington,New York,418717
+547,India,Delhi,San Francisco,159101
+548,UK,Haryana,Gurugram,595972
+549,UK,Tamil Nadu,Seattle,388790
+550,USA,Texas,Bangalore,990617
+551,UK,,San Francisco,33049
+552,UK,Uttar Pradesh,Bengaluru,834965
+553,UK,England,Seattle,460260
+554,  USA ,CALIFORNIA,CHENNAI,983811
+555,USA,TAMIL NADU,Gurugram,692673
+556,USA,Karnataka,Edinburgh,750419
+557, india  ,delhi,Manchester,533374
+558,USA,Tamil Nadu,delhi,820777
+559,UK,West Bengal,  SAN FRANCISCO  ,647577
+560,USA,West Bengal,Gurugram,472370
+561,UK,new york,Seattle,987225
+562,USA,Telangana,Mumbai,19823
+563,  UK ,Delhi,Manchester,291232
+564,UK,Haryana,Pune,51975
+565,India,  new york ,Kolkata,109540
+566,USA,Haryana,Chennai,640652
+567,UK,WASHINGTON,Glasgow,497827
+568,India,New York,  BIRMINGHAM ,37663
+569,USA,England,London,151991
+570,USA,,Manchester,67679
+571,India,Scotland,Gurugram,40977
+572,UK,Washington,Hyderabad,718992
+573, usa  ,England,  mumbai  ,149115
+574,India,MAHARASHTRA,Noida,453151
+575,India,Tamil Nadu,Noida,98223
+576,USA,Scotland,Pune,70890
+577,UK,Haryana,Leeds,821747
+578,India,Maharashtra,manchester,28071
+579,India,WEST BENGAL,Glasgow,814635
+580,USA,Telangana,EDINBURGH,636226
+581,USA,,Seattle,453824
+582,UK,West Bengal,Leeds,104000
+583,UK,,Austin,825948
+584,uk,washington,Gurugram,987474
+585,India,Karnataka,KOLKATA,455754
+586,India,Karnataka,Delhi,351492
+587,USA,England,Pune,990123
+588,  usa ,  delhi  ,Chennai,599522
+589,UK,Washington,Seattle,591072
+590,UK,Washington,Bengaluru,138304
+591,India,maharashtra,Glasgow,79449
+592, UK  ,Telangana,Seattle,707274
+593,India,California,San Francisco,99643
+594,UK,Maharashtra,Chennai,251836
+595,USA,West Bengal,Edinburgh,208940
+596,UK,CALIFORNIA,Pune,924926
+597,India,California,Leeds,365517
+598,USA,  karnataka  ,san francisco,767521
+599,USA,  TEXAS ,Manchester,37350
+600,India,California,Chennai,717296
+601,UK,Karnataka,Chennai,980729
+602,USA,Uttar Pradesh,Bangalore,649639
+603,USA,Scotland,Kolkata,712956
+604,USA,California,Pune,25305
+605,India,telangana,Glasgow,437497
+606,India,Maharashtra,Delhi,307869
+607,India,California, seattle ,165953
+608,USA,New York,Bangalore,943890
+609,India,Washington,Hyderabad,30358
+610,UK,Telangana,Seattle,103267
+611, USA  ,Uttar Pradesh,Hyderabad,182745
+612,India,New York,Leeds,976020
+613,India,california,Austin,924945
+614,USA,Washington,New York,257164
+615, usa  ,scotland, seattle  ,21338
+616,india,Tamil Nadu,pune,10412
+617,UK,england,Bangalore,17543
+618,INDIA,haryana,Kolkata,43496
+619,UK,Tamil Nadu,Hyderabad,160692
+620,UK,Tamil Nadu,London,320156
+621, UK  ,England,Kolkata,54425
+622,India,Uttar Pradesh,Delhi,48756
+623,India,Delhi,Delhi,643176
+624,India,Scotland,Bengaluru,791095
+625,UK,Texas,glasgow,933727
+626, usa ,  ENGLAND ,Seattle,93042
+627,UK,New York,Austin,95999
+628,India,WASHINGTON,Hyderabad,27955
+629,India,Tamil Nadu,Pune,47841
+630,India,New York,MANCHESTER,170640
+631,usa,Washington,San Francisco,75510
+632,UK,Scotland,Chennai,44911
+633,USA, WEST BENGAL  ,Seattle,844086
+634,India,Uttar Pradesh,Pune,500573
+635,USA,Washington,Manchester,42479
+636,India,England,Edinburgh,71476
+637,India,Tamil Nadu,Seattle,406955
+638,UK,West Bengal,Mumbai,46208
+639,India,West Bengal,Seattle,30150
+640,UK,Scotland,London,695468
+641,india,Telangana,PUNE,798646
+642,India,  england  ,Birmingham,737144
+643,UK,New York,Glasgow,954882
+644,UK,,Glasgow,31352
+645,India,California,Pune,286141
+646,India,Texas,Hyderabad,998320
+647,USA,CALIFORNIA,Austin,734736
+648,India,Telangana,CHENNAI,638685
+649,USA,Uttar Pradesh,  leeds ,278031
+650,UK,Karnataka,Birmingham,219180
+651,India,California,Leeds,166234
+652,India,KARNATAKA,Pune,49954
+653,India,England,Delhi,278352
+654,USA,WEST BENGAL,  pune  ,179459
+655,USA,Texas,pune,509995
+656,USA,Tamil Nadu,Mumbai,295004
+657,USA,Washington, BANGALORE  ,566152
+658,India,Texas,Bengaluru,825256
+659,USA,Tamil Nadu,Bangalore,45270
+660,UK,Texas,Birmingham,159163
+661,India,Uttar Pradesh,Kolkata,92637
+662,India,WEST BENGAL,  LONDON ,61934
+663,India,Telangana,Pune,74895
+664,  USA  ,Maharashtra,Bangalore,525523
+665,India,Texas, delhi ,940530
+666,USA,Texas,Glasgow,70921
+667,UK,Texas,Chennai,105486
+668,USA,  MAHARASHTRA , AUSTIN  ,18335
+669,USA,Uttar Pradesh, LONDON ,96900
+670, india ,Karnataka,Mumbai,99112
+671,India,Haryana,Noida,21130
+672,UK,Washington,Delhi,449652
+673,INDIA,Tamil Nadu,Glasgow,861315
+674,USA,Tamil Nadu,Birmingham,742612
+675,  UK  ,Karnataka,Austin,422710
+676,USA,Delhi,San Francisco,76703
+677,  UK ,West Bengal,Austin,389336
+678,INDIA,  TAMIL NADU ,Edinburgh,887494
+679,uk,West Bengal,NOIDA,708364
+680,India,West Bengal,Mumbai,99780
+681,USA,Karnataka,Mumbai,252617
+682,USA,West Bengal,San Francisco,645977
+683,India,New York,Chennai,21174
+684,usa,West Bengal,Gurugram,450605
+685,UK,Maharashtra,Pune,19348
+686,USA,Karnataka,Gurugram,33714
+687,uk,California,Pune,138102
+688,India,Washington,  pune ,174460
+689,UK,Scotland,Birmingham,464778
+690,USA, tamil nadu  ,Glasgow,189930
+691,India,Haryana,Leeds,631089
+692,India,  karnataka ,Pune,727438
+693, usa ,West Bengal,Hyderabad,827627
+694,India,Haryana,seattle,279208
+695,UK,Maharashtra,Leeds,254697
+696,UK,Haryana,Seattle,313945
+697,USA,Uttar Pradesh,Chennai,82592
+698,  INDIA  ,England,Birmingham,308124
+699,India,  CALIFORNIA  ,  chennai ,54261
+700,UK,California,Edinburgh,625830
+701,India,Telangana,london,383821
+702,India,new york,Birmingham,277804
+703,India,California,Austin,60343
+704, UK  ,West Bengal,Gurugram,139081
+705,UK,New York,Mumbai,818216
+706,India,Texas,Austin,455249
+707,UK,New York,Mumbai,319930
+708,USA,Delhi,Mumbai,29065
+709,UK,New York,MUMBAI,93460
+710,UK,Tamil Nadu,Leeds,712380
+711,india,West Bengal,Bengaluru,619332
+712,USA,Washington,Austin,416837
+713,  uk ,england,Chennai,389106
+714,UK,TELANGANA,Birmingham,128295
+715,uk,Maharashtra,Leeds,113807
+716,UK,Telangana,SEATTLE,52348
+717,USA,Uttar Pradesh,Bengaluru,257504
+718,UK,,Leeds,93285
+719,  USA  ,England,Gurugram,338067
+720,India,Karnataka,Birmingham,585008
+721,India,Texas,Bangalore,792440
+722,UK,ENGLAND,Hyderabad,494540
+723,USA, england ,Birmingham,45909
+724,India,Telangana,hyderabad,844699
+725,UK,Haryana,Bangalore,119870
+726,USA,West Bengal, seattle ,303196
+727,India,  ENGLAND  ,Kolkata,348683
+728,INDIA,West Bengal,Kolkata,334677
+729,UK,Uttar Pradesh,Bengaluru,126790
+730,India,Karnataka,Glasgow,35289
+731,UK,Delhi,Kolkata,65129
+732,India,Washington,Birmingham,849074
+733,USA,  california ,Bangalore,587462
+734,USA,Tamil Nadu,Edinburgh,639773
+735,USA,Karnataka,Bangalore,930914
+736,India,Uttar Pradesh,Edinburgh,186188
+737,UK, scotland  ,Kolkata,14748
+738,India,Texas,Bengaluru,842129
+739,USA, TEXAS  ,Hyderabad,764795
+740,UK,West Bengal, BENGALURU  ,13709
+741,USA,Delhi,Pune,40355
+742,India, DELHI ,  bengaluru  ,811131
+743,USA,West Bengal,Kolkata,551015
+744,USA,England,Hyderabad,506332
+745,  usa ,  CALIFORNIA  ,NOIDA,256542
+746,USA,Tamil Nadu, hyderabad ,273416
+747,UK,Maharashtra,Delhi,405062
+748,UK,California,Chennai,62224
+749,  INDIA  ,Tamil Nadu,San Francisco,663586
+750,india,Karnataka,Hyderabad,601708
+751,india,Texas,Manchester,966651
+752,UK,maharashtra, NOIDA  ,161629
+753,UK,New York,Seattle,76040
+754,India,Haryana,seattle,592734
+755,UK,karnataka,chennai,855195
+756,USA,Karnataka, gurugram  ,390160
+757,UK,Delhi,Manchester,648248
+758,UK,Telangana,MANCHESTER,920023
+759,UK,Telangana,  BIRMINGHAM ,313920
+760,UK,California,austin,989765
+761,USA,West Bengal,Birmingham,342804
+762,USA, DELHI ,Delhi,476965
+763,India,California,Glasgow,77641
+764,UK,,Chennai,922827
+765,UK,Texas,Chennai,604492
+766,UK,New York,Noida,753983
+767,UK,Maharashtra,Chennai,32700
+768,UK,Haryana,  edinburgh ,921052
+769,UK,KARNATAKA,Gurugram,858574
+770, usa ,Maharashtra, MANCHESTER  ,228148
+771,India,Maharashtra,New York,30559
+772,  usa ,Tamil Nadu,New York,586261
+773,  UK  ,New York,Gurugram,455540
+774,USA,Texas,BANGALORE,71642
+775,USA,New York,San Francisco,86539
+776,USA,Haryana,Manchester,31732
+777,UK,Texas,EDINBURGH,359747
+778,UK,England,New York,715650
+779,UK,England,PUNE,523570
+780,USA,new york,Chennai,375987
+781,India,WEST BENGAL,New York,738353
+782,USA,England,Glasgow,81726
+783,UK,Telangana,New York,117640
+784,UK,Tamil Nadu,Noida,62528
+785,USA,New York,SEATTLE,924845
+786,UK,Haryana,edinburgh,62638
+787,India,Texas,  DELHI  ,601108
+788,UK,Haryana,Manchester,78866
+789,USA,Haryana,Delhi,29087
+790,India, KARNATAKA  ,CHENNAI,272502
+791,USA,England,Noida,255576
+792,India,NEW YORK,Leeds,17114
+793,USA,  england  ,New York,965291
+794,UK,Uttar Pradesh,Pune,986089
+795,India,Telangana,Mumbai,20975
+796,USA, CALIFORNIA  ,Birmingham,21023
+797,UK,England,Birmingham,645735
+798,India,New York,Hyderabad,488043
+799,UK,California,Chennai,386103
+800,India,Tamil Nadu,  glasgow  ,166203
+801,UK,Maharashtra,Leeds,260775
+802,INDIA,Texas,  mumbai  ,109337
+803,India, west bengal  ,Edinburgh,56427
+804,india,Tamil Nadu,hyderabad,614723
+805,USA,UTTAR PRADESH,Bengaluru,71529
+806,USA,England,Birmingham,464167
+807,India,Haryana,Birmingham,446809
+808,USA, WASHINGTON ,Gurugram,41921
+809,uk,  washington ,Noida,395451
+810,India,Telangana,Hyderabad,37355
+811,UK,,Leeds,14835
+812,India,England,Bangalore,644447
+813,India,Delhi,Noida,597562
+814,India,,Noida,802965
+815,India,Haryana,Bangalore,48088
+816,USA, new york  ,Gurugram,965184
+817,India,Karnataka,Delhi,417428
+818,USA,California,Bengaluru,419187
+819,India,Karnataka,Edinburgh,790907
+820,  uk ,,san francisco,983439
+821,UK,Maharashtra,Chennai,182844
+822,India,SCOTLAND,Edinburgh,651820
+823, USA ,Washington,Bangalore,265421
+824,UK,Uttar Pradesh,Bengaluru,55445
+825,USA,Uttar Pradesh,Gurugram,498929
+826,india,WASHINGTON,noida,680466
+827,USA,Scotland,  glasgow ,673695
+828,India,Scotland,London,563556
+829, INDIA ,Delhi,Noida,675278
+830,USA,WASHINGTON,SEATTLE,229473
+831,USA,Tamil Nadu,  NEW YORK ,75545
+832,USA,West Bengal,HYDERABAD,94791
+833,UK,  tamil nadu  ,  KOLKATA ,944573
+834,USA,new york,  MUMBAI ,517009
+835,UK,West Bengal, birmingham  ,418714
+836,  UK ,telangana,seattle,326156
+837,UK,Scotland, bangalore ,47892
+838,USA,Texas,Pune,625303
+839,India,Uttar Pradesh,San Francisco,161813
+840,India,New York,Mumbai,127712
+841,USA,Karnataka,Manchester,724785
+842,UK,Texas,London,867214
+843,UK,New York,Kolkata,72292
+844,USA,texas,Chennai,385977
+845,UK,Scotland,Leeds,235230
+846,India,England,  leeds ,818040
+847,UK,  california ,Birmingham,906741
+848,India,,  austin  ,369114
+849,UK,England,Chennai,82474
+850,India,NEW YORK,Kolkata,96704
+851,india,West Bengal,Seattle,932972
+852,UK,West Bengal,Pune,251456
+853,India,Haryana,Pune,904449
+854,UK,England,Kolkata,962312
+855,UK,tamil nadu,Edinburgh,18702
+856,UK,Texas,New York,100404
+857,UK, DELHI  ,Mumbai,803286
+858,India,England, EDINBURGH  ,374907
+859,UK,Karnataka,Chennai,773744
+860,UK,MAHARASHTRA,Kolkata,815460
+861, UK ,DELHI,Kolkata,984574
+862,India,Karnataka,Pune,765220
+863,uk,  new york  ,Manchester,335365
+864,India, england ,Noida,442786
+865,USA,Haryana,Mumbai,60612
+866,UK,Tamil Nadu,Chennai,910006
+867,UK,,Chennai,33524
+868,USA,England,Seattle,300244
+869,USA,Washington,Manchester,897348
+870,USA,washington,Pune,104809
+871,UK,Karnataka,  NOIDA  ,42201
+872,  uk ,England,San Francisco,808690
+873,UK, KARNATAKA  ,Manchester,244528
+874,India,Washington,Austin,66397
+875,USA,West Bengal,san francisco,138765
+876,UK,California,Seattle,931538
+877,UK,Karnataka,Manchester,63932
+878,India,England,Manchester,943523
+879,USA,Washington,Gurugram,646237
+880,india,California,Glasgow,301152
+881,India,,Birmingham,47744
+882,INDIA,Haryana,Gurugram,55543
+883,UK, england ,Gurugram,994751
+884,India,California,Delhi,192193
+885,USA,Texas,Bengaluru,46187
+886,UK,Haryana,Manchester,605950
+887,  india  , WASHINGTON  ,PUNE,238311
+888,India,Haryana,Chennai,900921
+889,India,Delhi,Chennai,608153
+890,UK,KARNATAKA,Leeds,289089
+891,USA,Washington,Austin,71877
+892,UK,Telangana,GURUGRAM,53125
+893,UK, washington  ,Chennai,59922
+894,UK,Washington,Bengaluru,718362
+895,UK,Washington,Austin,787409
+896,USA,Tamil Nadu,Pune,661419
+897,UK,TEXAS,Mumbai,52944
+898,UK,Maharashtra,Edinburgh,740053
+899,USA,Delhi, BENGALURU  ,960395
+900,USA,Texas,Chennai,34285
+901,UK,England,Manchester,399770
+902,India,DELHI,Birmingham,52808
+903,  UK  ,Uttar Pradesh,Kolkata,581680
+904,UK,Karnataka,San Francisco,381342
+905,USA,Scotland,Bengaluru,639542
+906,India,  west bengal ,chennai,144238
+907,India,Washington,Hyderabad,101252
+908,  usa  ,Tamil Nadu,Bengaluru,926196
+909,UK,Uttar Pradesh,Austin,87709
+910,India, WASHINGTON ,London,585450
+911,India,Maharashtra,Noida,415826
+912,UK,Delhi,Birmingham,69494
+913,UK,Karnataka,Gurugram,705605
+914,India,Tamil Nadu,Hyderabad,427359
+915,USA,Karnataka,Mumbai,702875
+916,India,Washington,Chennai,106949
+917,India,Tamil Nadu,Seattle,863185
+918,India,Uttar Pradesh,Gurugram,65393
+919,USA,California,Leeds,828913
+920,UK,England,Mumbai,16941
+921,India,Uttar Pradesh,London,35934
+922,India,Texas,Seattle,880722
+923,USA,  ENGLAND ,  HYDERABAD ,555102
+924,UK,New York,pune,437889
+925,USA,Haryana,Bengaluru,576467
+926,UK,Delhi,Hyderabad,456600
+927,  usa ,Washington,Mumbai,415557
+928,USA,washington,Bengaluru,66800
+929,India,Maharashtra,KOLKATA,52318
+930,India,England,Gurugram,350875
+931,India,Washington,Glasgow,563389
+932,UK,  CALIFORNIA ,Glasgow,80390
+933,USA,Washington,MANCHESTER,62329
+934,India,west bengal,Bengaluru,353490
+935,USA,TAMIL NADU,Kolkata,667376
+936,India,Telangana,birmingham,49811
+937,UK,Maharashtra,Chennai,608041
+938,USA,Washington,Pune,65479
+939,USA,California,  birmingham  ,95392
+940,UK,England,Glasgow,842729
+941,  usa ,KARNATAKA,Bangalore,610736
+942,UK,Karnataka,Chennai,29963
+943,India,Telangana,Mumbai,417267
+944,India,Washington,Mumbai,750199
+945, UK ,Washington,Gurugram,988900
+946, UK  ,california,Chennai,323777
+947,UK,Karnataka,Hyderabad,83477
+948,India,West Bengal,Birmingham,24388
+949,  usa ,West Bengal,Edinburgh,15569
+950,UK, new york ,San Francisco,694124
+951,UK,Delhi,Chennai,728861
+952, INDIA  ,Maharashtra,New York,529802
+953,USA,Tamil Nadu,austin,358090
+954, usa ,,Gurugram,22015
+955,USA,maharashtra,Edinburgh,145002
+956,India,Maharashtra,Chennai,871954
+957,UK,Uttar Pradesh,MANCHESTER,16254
+958,India,Scotland,Kolkata,779574
+959,USA,Washington,Mumbai,598870
+960,India,Maharashtra,London,311791
+961,  UK ,New York, KOLKATA ,81774
+962,UK,Haryana,Hyderabad,16090
+963,India,England,London,21637
+964,UK,Karnataka,Manchester,777775
+965,USA,HARYANA,London,124071
+966,India,Tamil Nadu,Chennai,682531
+967,USA,CALIFORNIA,Glasgow,51240
+968,UK,tamil nadu,New York,357218
+969,India,,Seattle,93807
+970,  USA ,Maharashtra,Edinburgh,463714
+971,USA,,Chennai,526650
+972,USA,Uttar Pradesh,Birmingham,431868
+973,UK,England,San Francisco,962129
+974,uk,  TEXAS  ,Austin,38732
+975,UK,Telangana,Noida,745753
+976,USA,New York,Bangalore,517170
+977,USA,NEW YORK,Bangalore,67108
+978,UK,Washington,Gurugram,97044
+979,USA,Delhi, leeds  ,580721
+980,USA,Karnataka,Mumbai,46668
+981,USA,  telangana ,London,385205
+982,UK,West Bengal,New York,441396
+983,  usa ,Washington,Leeds,664037
+984, UK  ,karnataka,  LONDON  ,230560
+985,USA,West Bengal,Delhi,466824
+986,  INDIA ,Tamil Nadu,Mumbai,247979
+987,INDIA,  KARNATAKA  ,Edinburgh,28777
+988,UK,New York,MANCHESTER,61745
+989,india,,MANCHESTER,470608
+990,USA,Maharashtra,Edinburgh,191865
+991,India, california ,Bangalore,998860
+992,USA,Telangana,New York,312890
+993,UK,New York,Manchester,33624
+994,India, uttar pradesh  ,Delhi,33321
+995,India,telangana,Austin,503704
+996, INDIA ,Uttar Pradesh,  HYDERABAD  ,909006
+997,USA,Maharashtra,Austin,274293
+998,USA,  WEST BENGAL ,NOIDA,883415
+999,India,Uttar Pradesh,Austin,65645
+1000,India,West Bengal,  KOLKATA ,480975
+1001,USA,Washington,Austin,283868
+1002,India,Delhi,Glasgow,759792
+1003,India, tamil nadu  ,Bengaluru,195257
+1004,USA,West Bengal,edinburgh,688579
+1005,UK,England,Chennai,89104
+1006,USA,Delhi,san francisco,290471
+1007,USA,England,Manchester,572930
+1008,UK,New York,Pune,936860
+1009,India,New York,Austin,97731
+1010,UK,Scotland,Bengaluru,618862
+1011,India,Uttar Pradesh,Chennai,575774
+1012,India,West Bengal,GLASGOW,735605
+1013,USA,Telangana,Austin,239789
+1014,UK,Scotland,Hyderabad,489593
+1015,UK,Karnataka,Delhi,915131
+1016,USA,Texas,Delhi,83686
+1017,USA,Telangana,Glasgow,167661
+1018, uk  ,New York,New York,668535
+1019,UK,New York,Bengaluru,345121
+1020,USA,New York,Kolkata,772108
+1021,India,Uttar Pradesh,Pune,467257
+1022,USA,Karnataka,London,14621
+1023,India,Texas,New York,246106
+1024,India,Karnataka,Leeds,358930
+1025,India,Uttar Pradesh, SAN FRANCISCO ,760482
+1026,  usa  ,England,Leeds,904462
+1027,uk,Maharashtra,Kolkata,969270
+1028,UK,telangana,Austin,971149
+1029,INDIA,Uttar Pradesh,Edinburgh,548874
+1030,India,Tamil Nadu,Pune,662926
+1031,India,Telangana,PUNE,953499
+1032,UK,  maharashtra ,Pune,218033
+1033,USA,West Bengal,Edinburgh,98869
+1034,USA,Tamil Nadu,Pune,44674
+1035, USA  ,uttar pradesh,Birmingham,45854
+1036,USA,Texas,Bangalore,670559
+1037,UK,,Austin,960120
+1038,  uk  ,,London,531734
+1039,  india  ,Haryana,  PUNE  ,473220
+1040,USA,Delhi,  SEATTLE  ,765627
+1041,UK,Delhi,Noida,11062
+1042, usa  ,New York,Austin,347736
+1043,India,England,Bengaluru,674736
+1044, INDIA ,washington,AUSTIN,16229
+1045,UK,Karnataka,Birmingham,550009
+1046,USA,Washington,Edinburgh,870173
+1047,USA,KARNATAKA,Hyderabad,672203
+1048,India,Haryana,Austin,366776
+1049,USA,Washington,seattle,13596
+1050,UK,Maharashtra,Glasgow,471923
+1051,India,England,Seattle,16168
+1052,USA,Haryana,Hyderabad,732387
+1053,UK,Maharashtra,San Francisco,631849
+1054,USA,Texas,Austin,567010
+1055,India,New York,Chennai,706440
+1056,  UK  ,Texas,Glasgow,36734
+1057,UK,Texas,Noida,16371
+1058,USA,Haryana,Hyderabad,126069
+1059,UK,Delhi, DELHI ,835265
+1060,India,Uttar Pradesh,Edinburgh,637198
+1061,USA,Maharashtra,Mumbai,83479
+1062,UK,West Bengal,Bengaluru,87735
+1063,USA,California,Chennai,91264
+1064,  UK ,West Bengal, new york ,33275
+1065,India,Washington,Seattle,82274
+1066,India,Delhi,Bangalore,574665
+1067,USA,Haryana,Chennai,462920
+1068,UK,Texas,Glasgow,291076
+1069,India,  maharashtra ,Pune,294053
+1070,UK,Delhi, EDINBURGH ,809913
+1071,UK,MAHARASHTRA,Mumbai,672735
+1072,India,WEST BENGAL,New York,699991
+1073,USA,Karnataka,Delhi,962522
+1074,India,Washington,Manchester,903692
+1075,USA,Tamil Nadu,  austin  ,212581
+1076,USA,Uttar Pradesh,San Francisco,13812
+1077,usa, WASHINGTON  ,London,38024
+1078,UK,,Hyderabad,68656
+1079,USA,Washington,Hyderabad,216421
+1080,USA,Haryana,Edinburgh,625893
+1081,USA,Washington,Pune,564374
+1082,India,Scotland,New York,172303
+1083,India,West Bengal,Edinburgh,37139
+1084,USA,Tamil Nadu,bengaluru,287210
+1085,USA,  DELHI ,Delhi,886237
+1086,USA,,  leeds ,962557
+1087,India,West Bengal, DELHI  ,244990
+1088,USA,New York,Noida,258518
+1089,USA,Texas,Mumbai,224040
+1090,India,Tamil Nadu,Leeds,768406
+1091,USA,Scotland,London,623138
+1092,usa,Washington,Manchester,518034
+1093,USA,Tamil Nadu,Seattle,856254
+1094,India,Karnataka,noida,14324
+1095,USA, NEW YORK  ,Noida,962755
+1096,India,HARYANA,Pune,19111
+1097,India,California,Glasgow,640677
+1098,India,Karnataka,Delhi,746465
+1099,UK,West Bengal,Manchester,403571
+1100,USA,West Bengal,London,784106
+1101,UK,tamil nadu,Noida,222883
+1102,India,Haryana,  EDINBURGH  ,843246
+1103,India,Delhi,Mumbai,862501
+1104,India,Delhi,Bangalore,10117
+1105,UK,England,Noida,487952
+1106,  uk ,New York,Kolkata,212221
+1107,India,England,Birmingham,899666
+1108,USA,West Bengal, bengaluru  ,360669
+1109,USA,Maharashtra,  gurugram ,859224
+1110,India,  karnataka ,Bengaluru,939873
+1111,India,West Bengal,Bengaluru,625134
+1112,UK,haryana,Delhi,635242
+1113,India,Telangana,San Francisco,441383
+1114,UK,England, LEEDS ,344761
+1115,India,karnataka,Leeds,932946
+1116,USA,Maharashtra,Edinburgh,98236
+1117,USA,UTTAR PRADESH,Mumbai,984011
+1118,UK,Karnataka,Austin,16469
+1119,India,Haryana,Austin,40105
+1120,UK,Texas, SAN FRANCISCO  ,928533
+1121,USA,Haryana,AUSTIN,74323
+1122,USA,Karnataka,Glasgow,716210
+1123,India,Haryana,GLASGOW,289139
+1124,uk,West Bengal,Glasgow,280448
+1125,UK,Maharashtra,London,55587
+1126,India,West Bengal,seattle,335659
+1127,USA,Uttar Pradesh,San Francisco,489678
+1128,USA,delhi,Mumbai,954016
+1129,USA,Texas,Austin,204537
+1130,USA,Tamil Nadu,Noida,964909
+1131,uk,  NEW YORK ,New York,52533
+1132,UK,New York,Leeds,888260
+1133, india , maharashtra  ,Manchester,11917
+1134,USA,Texas,Seattle,382762
+1135,USA,  tamil nadu ,London,656542
+1136,UK,Scotland,Pune,886275
+1137,UK,Scotland,EDINBURGH,467436
+1138, USA ,West Bengal,CHENNAI,609930
+1139,USA,West Bengal,Austin,57362
+1140,UK,ENGLAND, mumbai ,30128
+1141,India,Scotland,Noida,485925
+1142,India,Maharashtra,  bangalore  ,866641
+1143,India,Delhi,Noida,69383
+1144,INDIA,West Bengal,Chennai,689833
+1145,  INDIA ,Washington,pune,182180
+1146,USA,Maharashtra,Austin,712246
+1147,  INDIA ,West Bengal,Pune,503081
+1148,UK,,Gurugram,401953
+1149,india,Haryana,Manchester,15287
+1150,India,New York,San Francisco,357665
+1151,UK,Delhi,Manchester,108512
+1152,UK,West Bengal,Noida,756702
+1153,INDIA,scotland,Mumbai,556292
+1154,UK,Scotland,Gurugram,29216
+1155,USA,NEW YORK,Delhi,89767
+1156,USA,Tamil Nadu,Mumbai,722117
+1157,India,Karnataka,Bangalore,529474
+1158,India,Uttar Pradesh,Delhi,142078
+1159,UK,HARYANA,  SEATTLE  ,468432
+1160,UK,Maharashtra,London,707812
+1161,uk,England,BIRMINGHAM,327645
+1162,India,england,Seattle,636507
+1163,UK,Scotland,Edinburgh,886667
+1164,India,Scotland,  SEATTLE ,405073
+1165,India,Delhi,Chennai,227309
+1166,UK,Texas,Pune,77444
+1167,UK,Maharashtra,  GURUGRAM  ,18567
+1168,India,Haryana,New York,80792
+1169,usa,KARNATAKA,  LEEDS  ,820801
+1170,USA,Uttar Pradesh,Bangalore,446699
+1171,India, TAMIL NADU ,new york,83698
+1172, INDIA ,Uttar Pradesh,  AUSTIN  ,15415
+1173,USA,  MAHARASHTRA  ,Birmingham,791519
+1174,UK,Texas,Bangalore,53925
+1175,USA,Scotland,Pune,15951
+1176,usa,New York,Bangalore,187388
+1177,USA,HARYANA,Glasgow,18007
+1178,India,Maharashtra,Mumbai,357802
+1179,USA,Scotland,Noida,51832
+1180,UK,Texas,Edinburgh,158596
+1181,India,Tamil Nadu,Seattle,451005
+1182,USA,Maharashtra,Pune,879554
+1183,  INDIA ,England,Noida,973172
+1184,USA, MAHARASHTRA ,Hyderabad,25524
+1185,UK,Karnataka,New York,622244
+1186,  INDIA  ,California,Edinburgh,512498
+1187,UK, WEST BENGAL ,bengaluru,779290
+1188,UK,england,Manchester,599097
+1189, usa ,  TELANGANA  ,  gurugram  ,30611
+1190,USA,haryana,Chennai,248056
+1191,USA,Telangana,Manchester,24060
+1192,USA, maharashtra , BENGALURU  ,838345
+1193,UK, delhi ,Manchester,94056
+1194,USA,California,Manchester,53303
+1195, usa  ,West Bengal,manchester,69207
+1196,India,  new york  ,Kolkata,830406
+1197,UK,Uttar Pradesh,Birmingham,39287
+1198,India,Telangana,Chennai,139711
+1199,  india  ,,Pune,21954
+1200,USA,Maharashtra,San Francisco,435484
+1201,India,california,New York,565317
+1202,India,California,Noida,318134
+1203,UK,Maharashtra,Noida,28574
+1204,USA,Maharashtra,Bengaluru,502400
+1205,India,West Bengal,Kolkata,250168
+1206,UK,Delhi,Birmingham,692016
+1207,India,Scotland,Edinburgh,789376
+1208,India,California,Noida,635534
+1209,india,Scotland, BENGALURU  ,55558
+1210,  USA  ,  scotland ,manchester,611937
+1211,India,Karnataka,Austin,511597
+1212,India,West Bengal,mumbai,192263
+1213,USA,Uttar Pradesh,Noida,635590
+1214,USA,Washington,Leeds,77506
+1215,India,MAHARASHTRA,London,665445
+1216,UK,Maharashtra,  birmingham  ,64917
+1217,India,  tamil nadu ,Glasgow,323810
+1218,UK,Telangana,Noida,196646
+1219,  india ,Texas,Bangalore,445266
+1220,usa,England,San Francisco,34519
+1221,UK,New York,Pune,590025
+1222,India,England,London,580703
+1223,India,Washington,New York,443054
+1224,India,Haryana,Bengaluru,957756
+1225,India,New York,Chennai,367552
+1226,INDIA,West Bengal,Chennai,159379
+1227,USA,Tamil Nadu,Kolkata,125053
+1228,USA, MAHARASHTRA ,Hyderabad,502662
+1229,  UK ,Maharashtra, KOLKATA  ,10922
+1230,UK,scotland,  GLASGOW ,198723
+1231,USA,Uttar Pradesh,Bangalore,675644
+1232,India, haryana  ,New York,20789
+1233,USA,England,Birmingham,984152
+1234,USA,Delhi, LEEDS  ,76656
+1235,UK,West Bengal,Glasgow,930460
+1236,USA,California,Kolkata,950916
+1237,India,Scotland,Manchester,132154
+1238,India,Karnataka,Gurugram,313942
+1239,  UK  ,Karnataka,Seattle,364480
+1240,India,Maharashtra,Pune,465821
+1241,India,Haryana,Kolkata,954211
+1242,USA,West Bengal,Hyderabad,381173
+1243, india ,karnataka,San Francisco,69201
+1244,usa,  TEXAS  ,Chennai,132265
+1245,USA,england,Delhi,465060
+1246,UK,Washington,Austin,343322
+1247, INDIA ,West Bengal,Kolkata,274944
+1248, usa ,  SCOTLAND  ,Kolkata,56197
+1249,INDIA,England,London,548396
+1250,uk,,Seattle,33710
+1251,INDIA,England,austin,39486
+1252,USA,Karnataka,Birmingham,171907
+1253,India,Washington,New York,81895
+1254,  usa  ,Maharashtra,Austin,74435
+1255, usa ,Haryana,Austin,402775
+1256,USA,Karnataka, leeds  ,30103
+1257,  india  ,Telangana,Gurugram,164772
+1258,USA,Delhi,new york,226108
+1259, USA , TEXAS  , kolkata  ,114382
+1260,UK,Karnataka,Birmingham,184291
+1261,UK,Scotland,BANGALORE,463339
+1262,USA,California,Pune,13756
+1263,USA,  DELHI  ,Pune,382753
+1264,USA,New York,Glasgow,26478
+1265,UK,NEW YORK,San Francisco,332050
+1266,USA,Telangana,Pune,532882
+1267,India,California,Birmingham,437827
+1268,  india  ,Washington,Bangalore,592313
+1269,UK,New York, birmingham ,486858
+1270, india ,Uttar Pradesh,Kolkata,754618
+1271,UK,Washington,Bengaluru,695603
+1272,USA,  england ,Edinburgh,87834
+1273,india,Delhi,PUNE,488349
+1274,UK,Uttar Pradesh,  BIRMINGHAM  ,114153
+1275,uk,New York,Bangalore,700613
+1276,uk,Maharashtra,Kolkata,340773
+1277,USA,  NEW YORK  ,Hyderabad,155318
+1278,India,Telangana,Leeds,10814
+1279,  india ,Maharashtra,Edinburgh,86077
+1280,USA,, EDINBURGH ,976906
+1281,India,Delhi,Hyderabad,233515
+1282,USA,California,Leeds,306988
+1283,USA,Uttar Pradesh,Manchester,83319
+1284,India,New York,Pune,225885
+1285,UK,Washington,Manchester,27368
+1286,India,Tamil Nadu,Noida,25328
+1287,UK,Washington,Pune,288014
+1288,India,SCOTLAND,  AUSTIN ,37306
+1289,USA,Scotland,Glasgow,95451
+1290,UK,West Bengal,Edinburgh,795275
+1291,UK,Washington,New York,47219
+1292,UK,,London,311951
+1293,UK,Uttar Pradesh,London,74644
+1294,UK,Texas,Hyderabad,70279
+1295,India,California,Birmingham,63028
+1296,India,WEST BENGAL,Birmingham,990695
+1297,UK,Delhi,MUMBAI,100126
+1298,INDIA,Uttar Pradesh,Glasgow,938761
+1299,UK,Scotland,Chennai,37632
+1300,uk,Washington,Kolkata,75310
+1301,UK,Uttar Pradesh,Mumbai,209945
+1302, UK ,Delhi,Manchester,417320
+1303,USA,Delhi,Manchester,350869
+1304,India,Telangana,Hyderabad,841426
+1305,India,MAHARASHTRA,Birmingham,598716
+1306,UK,Delhi,Birmingham,275399
+1307,USA,California,San Francisco,78904
+1308,USA,Uttar Pradesh,Glasgow,234869
+1309, UK ,,Edinburgh,278954
+1310,USA,DELHI, mumbai ,769078
+1311,USA,Washington,Manchester,134560
+1312,USA,Washington,Manchester,86589
+1313,USA,Texas,Gurugram,384260
+1314,USA,  karnataka ,gurugram,232717
+1315,UK,Uttar Pradesh,Seattle,278595
+1316,INDIA,Washington,Austin,748373
+1317,  USA ,Maharashtra,Bangalore,479862
+1318,USA,Scotland,  pune ,905688
+1319,India,Tamil Nadu,Hyderabad,594592
+1320,UK,New York,London,200158
+1321,  uk ,Maharashtra,Glasgow,808533
+1322,  INDIA  ,Scotland,Delhi,47430
+1323,USA,England,London,532498
+1324,India,Delhi,Gurugram,430388
+1325,UK,Maharashtra,Hyderabad,21694
+1326,  INDIA ,Maharashtra,Birmingham,66264
+1327, INDIA  ,Haryana,DELHI,568276
+1328,India,New York,Pune,67545
+1329,USA,England,Chennai,611411
+1330,UK,Telangana,New York,925656
+1331,UK,TELANGANA,Glasgow,984377
+1332,India,West Bengal,Mumbai,113224
+1333,USA,Scotland,Birmingham,50738
+1334,  USA ,West Bengal,Delhi,35150
+1335,India,Texas,Manchester,950163
+1336,uk,Haryana,New York,59688
+1337,USA,West Bengal,Leeds,863978
+1338,UK,Delhi,Mumbai,566725
+1339,India,Tamil Nadu,Seattle,763937
+1340,UK,Texas, glasgow  ,632358
+1341,UK,delhi,  gurugram  ,226161
+1342,USA,Scotland,Seattle,632954
+1343,India,England,Mumbai,944193
+1344,India,Texas,Hyderabad,46368
+1345,uk,Washington,Mumbai,762143
+1346,UK,California,Gurugram,666202
+1347, uk ,Washington,Edinburgh,301579
+1348,INDIA,Haryana,Seattle,89026
+1349,USA,washington,Leeds,871253
+1350, uk ,uttar pradesh,Pune,77526
+1351,USA,Delhi,Noida,906388
+1352,UK,Scotland,Bangalore,318967
+1353,USA,Delhi,Noida,56240
+1354,India,Tamil Nadu,bangalore,47148
+1355,UK,Washington,Bangalore,194270
+1356,USA,England,Mumbai,891189
+1357,UK,Uttar Pradesh,Glasgow,643385
+1358,India,Delhi,Bangalore,765755
+1359,UK,Scotland,Mumbai,247313
+1360,USA,West Bengal,Edinburgh,37696
+1361,USA,Uttar Pradesh,Mumbai,346726
+1362,USA,,Manchester,956912
+1363,USA,,Noida,56163
+1364,  USA ,Uttar Pradesh,pune,29816
+1365,USA,,Austin,857907
+1366,USA,Haryana,GURUGRAM,62853
+1367,India,Karnataka,Delhi,255989
+1368,USA,Washington,Seattle,721019
+1369,India,Washington,Bengaluru,776926
+1370,USA,WASHINGTON,Bangalore,85452
+1371,USA,Haryana,Seattle,687111
+1372,  uk  ,maharashtra,Austin,251878
+1373,USA,Scotland,LEEDS,85520
+1374,UK,Tamil Nadu,New York,11759
+1375,India,Washington,San Francisco,881452
+1376,USA,Haryana,Bangalore,535165
+1377,UK,Scotland,Mumbai,978806
+1378,India,  delhi ,Gurugram,233554
+1379, india ,Maharashtra,Leeds,910874
+1380,India,Tamil Nadu,Bengaluru,43719
+1381,India,Uttar Pradesh,Gurugram,551282
+1382, INDIA  ,New York,  MUMBAI  ,12079
+1383,USA,Karnataka,Edinburgh,159676
+1384,UK,Washington,Gurugram,37952
+1385,India,Telangana,Chennai,96444
+1386,India,  west bengal  ,Manchester,273532
+1387,UK,New York,  mumbai ,82847
+1388,USA,Maharashtra,London,717895
+1389,USA,Tamil Nadu,New York,99106
+1390,USA,maharashtra,Kolkata,249521
+1391, UK ,West Bengal,Gurugram,526752
+1392,UK,  west bengal  ,Noida,688365
+1393,India,Texas,Leeds,924690
+1394,USA,Tamil Nadu,Bangalore,58302
+1395,uk,,Austin,357009
+1396,UK,Scotland,Edinburgh,237717
+1397,India,WASHINGTON,Mumbai,481915
+1398,USA,Karnataka,Chennai,662288
+1399,UK,Delhi,Birmingham,651025
+1400,USA,West Bengal,Leeds,897917
+1401,USA,Haryana,New York,400709
+1402,India,Washington,  CHENNAI ,951587
+1403,UK,Karnataka,Bengaluru,286240
+1404,UK,Scotland,Bangalore,62487
+1405,india,Texas,Glasgow,374486
+1406,USA,Telangana, mumbai  ,50806
+1407,UK,Texas,Seattle,58770
+1408,USA,New York,Gurugram,178623
+1409,usa,Maharashtra,Hyderabad,465321
+1410,USA,Karnataka,LEEDS,962061
+1411,UK,Telangana,New York,283675
+1412,UK,Haryana,Edinburgh,837334
+1413,India,Washington,San Francisco,36399
+1414,India,New York,Noida,95382
+1415,UK,ENGLAND,Glasgow,91244
+1416,USA,Delhi,Bengaluru,86534
+1417,  UK  ,,Edinburgh,605815
+1418,USA,  CALIFORNIA  ,Austin,40678
+1419,UK,WEST BENGAL,Bangalore,176218
+1420,UK,Tamil Nadu,Leeds,687518
+1421,USA,HARYANA,Kolkata,870044
+1422,India,Scotland,Leeds,436199
+1423,UK,Haryana,Glasgow,549589
+1424,UK,Delhi,Birmingham,41480
+1425,USA,Delhi,Seattle,578446
+1426,UK,England,GURUGRAM,562052
+1427,India,California,NOIDA,82258
+1428,USA,,San Francisco,139986
+1429,India,West Bengal,Bangalore,34160
+1430,USA,Tamil Nadu,New York,447739
+1431,India,Washington,Noida,89111
+1432,UK, WEST BENGAL  ,EDINBURGH,74929
+1433,USA,  DELHI ,Noida,697794
+1434,USA,West Bengal,London,134911
+1435,UK,Texas, LONDON  ,973559
+1436,India,West Bengal,Bangalore,525037
+1437,UK,Scotland,Mumbai,830399
+1438,uk,TAMIL NADU,Edinburgh,999885
+1439,UK,Tamil Nadu,Mumbai,94458
+1440,USA,Texas,Noida,112175
+1441,  INDIA ,Delhi,Noida,64771
+1442,USA,Washington, manchester ,599876
+1443,India,New York,Pune,745588
+1444,USA,Karnataka,Hyderabad,96925
+1445,India,  new york ,London,76358
+1446,INDIA,haryana,Bangalore,510543
+1447,India,Uttar Pradesh,  gurugram ,147057
+1448,India,Maharashtra,New York,368294
+1449,  INDIA  ,TAMIL NADU,Bangalore,890857
+1450,usa,West Bengal, new york ,354726
+1451,India,Delhi,Delhi,378176
+1452,uk,Karnataka,New York,12198
+1453,India,Karnataka, AUSTIN  ,808754
+1454,USA,West Bengal,Edinburgh,267292
+1455,India,Texas,San Francisco,244931
+1456,UK,England,New York,543676
+1457,India,Telangana,Kolkata,41419
+1458,USA,England,Hyderabad,481009
+1459,USA,Haryana,Kolkata,18705
+1460,UK,  texas  ,glasgow,52880
+1461,USA,Tamil Nadu,Birmingham,360910
+1462,India,England,Birmingham,123236
+1463,USA,  MAHARASHTRA  ,New York,187955
+1464,india,Washington,Seattle,95514
+1465,India,,Bangalore,727433
+1466,UK,Texas,Chennai,770718
+1467,India,Delhi,Mumbai,330785
+1468,UK,new york,Gurugram,194914
+1469,India,  CALIFORNIA  ,Glasgow,86918
+1470,UK,Maharashtra,Austin,478387
+1471,USA,England,Pune,638884
+1472,USA,Tamil Nadu,Birmingham,756639
+1473,uk,uttar pradesh,Edinburgh,294269
+1474,UK,Washington,Birmingham,997928
+1475,India,Washington,San Francisco,72516
+1476,USA,West Bengal,Glasgow,238155
+1477,India,Washington,Gurugram,220674
+1478,USA,Delhi,New York,881817
+1479,India,Maharashtra,San Francisco,27771
+1480,  UK ,West Bengal,Pune,39975
+1481,USA,,London,356713
+1482,India,Delhi,Austin,541501
+1483, UK ,California,New York,643351
+1484,USA, NEW YORK  ,Mumbai,167642
+1485,India,,Manchester,96143
+1486,USA,,London,807280
+1487,India,  new york ,Gurugram,38529
+1488,India,  ENGLAND  ,Chennai,135954
+1489,USA,,Gurugram,127856
+1490,  INDIA ,England,Austin,626861
+1491,India,New York,Chennai,659655
+1492,India,Haryana,Kolkata,595553
+1493,India,Scotland,PUNE,862092
+1494,UK,telangana,Glasgow,70774
+1495,USA,Scotland,Delhi,123752
+1496,  INDIA  ,Uttar Pradesh,  LONDON ,941461
+1497,UK,Karnataka,Chennai,248757
+1498,uk,KARNATAKA,  AUSTIN  ,413837
+1499,India,Scotland,  new york ,216739
+1500,UK,Texas,San Francisco,942393
+760,UK,California,austin,989765
+1055,India,New York,Chennai,706440
+376,UK,England,PUNE,829903
+7,USA,Texas,Austin,621430
+1490,  INDIA ,England,Austin,626861
+1355,UK,Washington,Bangalore,194270
+996, INDIA ,Uttar Pradesh,  HYDERABAD  ,909006
+1160,UK,Maharashtra,London,707812
+688,India,Washington,  pune ,174460
+615, usa  ,scotland, seattle  ,21338
+185,USA,Delhi,New York,626981
+1388,USA,Maharashtra,London,717895
+1209,india,Scotland, BENGALURU  ,55558
+1298,INDIA,Uttar Pradesh,Glasgow,938761
+162,USA,California,  KOLKATA  ,353618
+572,UK,Washington,Hyderabad,718992
+626, usa ,  ENGLAND ,Seattle,93042
+655,USA,Texas,pune,509995
+862,India,Karnataka,Pune,765220
+260,USA, NEW YORK ,Edinburgh,75733
+318,UK,WEST BENGAL,Delhi,488215
+817,India,Karnataka,Delhi,417428
+498, UK ,Telangana,New York,494366
+1175,USA,Scotland,Pune,15951
+1363,USA,,Noida,56163
+870,USA,washington,Pune,104809
+1164,India,Scotland,  SEATTLE ,405073
+937,UK,Maharashtra,Chennai,608041
+500,India,England,glasgow,200235
+1244,usa,  TEXAS  ,Chennai,132265
+1249,INDIA,England,London,548396
+656,USA,Tamil Nadu,Mumbai,295004
+433,India,Delhi,Pune,764076
+1268,  india  ,Washington,Bangalore,592313
+972,USA,Uttar Pradesh,Birmingham,431868
+1016,USA,Texas,Delhi,83686
+334,UK,Telangana,Noida,907789
+165,USA,Washington,Noida,222096
+546, INDIA ,Washington,New York,418717
+969,India,,Seattle,93807
+312,usa,Delhi,Birmingham,480002
+289,India,  new york  ,San Francisco,108155
+368,USA,,Bangalore,673665
+740,UK,West Bengal, BENGALURU  ,13709
+270,USA,,Delhi,25708

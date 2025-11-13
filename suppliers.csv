@@ -1,0 +1,511 @@
+supplier_id,supplier_name,contact_email,phone,location_id,rating
+1,Wilson Supplies Co.,contact_1@supplier.com,(305) 344-8015,96,4.87
+2,Williams Supplies Co.,contact_2@example.com,462-291-2904,894,4.29
+3,Jones Supplies Co.,contact_3@example.com,+91-463-207-2132,756,4.56
+4,Patel Supplies Co.,contact_4@supplier.com,(021) 758-7924,1110,2.81
+5,Jones Supplies Co.,contact_5@example.com,+91-647-404-3524,415,3.85
+6,Taylor Supplies Co.,contact_6@supplier.com,155-456-4073,394,3.24
+7,Nair Supplies Co.,contact_7@supplier.com,+91-895-022-9356,696,5.0
+8,DAVIS SUPPLIES CO.,contact_8@example.com,935-076-8210,844,4.8
+9,JONES SUPPLIES CO.,contact_9@example.com,+91-241-236-2873,604,3.52
+10,Reddy Supplies Co.,contact_10@mail.com,000-072-5246,582,2.92
+11,Nair Supplies Co.,contact_11@mail.com,+91-155-259-9418,133,4.14
+12,Miller Supplies Co.,contact_12@mail.com,(727) 822-1790,791,4.76
+13,Smith Supplies Co.,contact_13@example.com,(766) 203-8404,649,2.79
+14,Smith Supplies Co.,contact_14@supplier.com,(774) 803-2176,1338,3.35
+15,Khan Supplies Co.,contact_15@example.com,(813) 527-2125,221,3.23
+16,nair supplies co.,contact_16@example.com,(170) 619-5119,976,4.61
+17,Smith Supplies Co.,contact_17@example.com,716-276-7656,1462,3.74
+18,Garcia Supplies Co.,contact_18@example.com,(460) 084-4242,1070,3.77
+19,Davis Supplies Co.,contact_19@mail.com,(885) 066-9937,1216,4.12
+20,Jones Supplies Co.,contact_20@example.com,533-113-4753,1403,3.39
+21,Reddy Supplies Co.,contact_21@supplier.com,671-611-7180,788,2.99
+22,Smith Supplies Co.,contact_22@mail.com,(809) 915-5067,691,4.96
+23,Miller Supplies Co.,,(178) 548-8028,1358,5.0
+24,Nair Supplies Co.,,(133) 122-0572,39,4.13
+25,Gupta Supplies Co.,contact_25@supplier.com,409-690-8769,1317,4.18
+26,  johnson supplies co. ,contact_26@supplier.com,(644) 407-0388,690,4.88
+27,Brown Supplies Co.,contact_27@example.com,(432) 249-0456,162,4.11
+28,Sharma Supplies Co.,contact_28@mail.com,821-286-8143,1355,3.71
+29,  DAVIS SUPPLIES CO. ,contact_29@mail.com,188-557-5036,1128,4.03
+30,Iyer Supplies Co.,contact_30@supplier.com,187-763-1254,161,4.98
+31,reddy supplies co.,contact_31@example.com,755-034-2805,1078,4.04
+32,Singh Supplies Co.,contact_32@mail.com,594-494-5715,1058,3.53
+33,Jones Supplies Co.,contact_33@mail.com,039-282-5053,242,4.1
+34,Reddy Supplies Co.,contact_34@example.com,783-995-0360,967,4.46
+35,Reddy Supplies Co.,contact_35@example.com,795-498-1456,890,4.38
+36,Davis Supplies Co.,contact_36@example.com,480-696-3843,113,4.39
+37,Gowda Supplies Co.,contact_37@supplier.com,+91-632-870-6877,1014,3.42
+38,  iyer supplies co.  ,contact_38@mail.com,(537) 281-1693,318,4.54
+39,Johnson Supplies Co.,contact_39@supplier.com,(978) 647-3158,23,4.02
+40,  GOWDA SUPPLIES CO.  ,contact_40@example.com,+91-096-989-8924,824,3.5
+41,Jones Supplies Co.,contact_41@example.com,773-003-5758,1142,4.53
+42,Brown Supplies Co.,contact_42@supplier.com,(819) 014-3387,701,3.68
+43,Davis Supplies Co.,contact_43@supplier.com,(501) 519-4455,1019,2.9
+44,Gupta Supplies Co.,contact_44@supplier.com,519-257-0015,1236,3.3
+45,Miller Supplies Co.,contact_45@supplier.com,832-798-4812,1442,3.87
+46,Khan Supplies Co.,contact_46@example.com,665-519-5321,1137,4.4
+47, williams supplies co.  ,contact_47@example.com,041-167-9730,1068,3.4
+48,Miller Supplies Co.,,+91-603-715-5849,128,3.83
+49,Patel Supplies Co.,contact_49@example.com,(349) 479-7167,876,3.15
+50, IYER SUPPLIES CO.  ,contact_50@mail.com,548-293-8576,158,4.69
+51,Singh Supplies Co.,contact_51@example.com,(120) 860-2334,827,5.0
+52,Sharma Supplies Co.,contact_52@supplier.com,(220) 690-1334,1418,5.0
+53,PATEL SUPPLIES CO.,contact_53@mail.com,(130) 109-9336,852,4.68
+54,Johnson Supplies Co.,contact_54@supplier.com,988-490-0517,512,4.6
+55,miller supplies co.,contact_55@mail.com,834-724-2922,45,2.55
+56,Taylor Supplies Co.,contact_56@supplier.com,+91-666-974-4369,1132,4.12
+57, IYER SUPPLIES CO. ,contact_57@example.com,(313) 782-6839,219,3.65
+58,Wilson Supplies Co.,,(240) 277-3177,443,4.62
+59,Miller Supplies Co.,contact_59@example.com,+91-932-180-6473,315,2.22
+60,Miller Supplies Co.,contact_60@mail.com,644-888-5548,177,4.14
+61,Verma Supplies Co.,contact_61@supplier.com,+91-976-654-3225,228,3.85
+62,DAVIS SUPPLIES CO.,contact_62@example.com,(352) 384-6914,267,4.78
+63,Johnson Supplies Co.,contact_63@example.com,(828) 536-7545,870,5.0
+64,Davis Supplies Co.,,+91-470-699-1809,838,3.35
+65,Singh Supplies Co.,contact_65@supplier.com,(580) 338-4450,1403,3.38
+66,Miller Supplies Co.,contact_66@example.com,082-308-7176,489,4.16
+67,Khan Supplies Co.,contact_67@mail.com,506-968-0188,702,5.0
+68,Johnson Supplies Co.,contact_68@example.com,(553) 342-0060,687,4.04
+69,  KHAN SUPPLIES CO.  ,contact_69@mail.com,(029) 331-0232,1314,3.1
+70,Reddy Supplies Co.,contact_70@supplier.com,(790) 163-7258,996,3.58
+71,Khan Supplies Co.,contact_71@mail.com,007-240-4572,357,4.14
+72,Taylor Supplies Co.,contact_72@mail.com,(298) 336-1752,872,4.17
+73,Singh Supplies Co.,contact_73@supplier.com,847-676-2162,204,3.51
+74,Iyer Supplies Co.,contact_74@example.com,213-700-4405,1237,3.56
+75,Davis Supplies Co.,contact_75@mail.com,+91-048-457-0182,552,3.31
+76,Taylor Supplies Co.,contact_76@mail.com,541-630-3566,323,4.8
+77,Brown Supplies Co.,contact_77@example.com,+91-625-737-1988,594,3.42
+78, patel supplies co.  ,contact_78@supplier.com,799-015-9484,181,3.67
+79,Nair Supplies Co.,contact_79@supplier.com,(193) 800-6291,499,3.65
+80,  verma supplies co. ,contact_80@example.com,+91-821-795-5966,1344,2.88
+81,Williams Supplies Co.,contact_81@mail.com,538-532-3214,83,3.4
+82,Gowda Supplies Co.,contact_82@supplier.com,152-598-0583,303,4.86
+83,Williams Supplies Co.,contact_83@supplier.com,(130) 298-9452,262,3.15
+84, miller supplies co.  ,contact_84@supplier.com,475-318-0036,784,3.33
+85,brown supplies co.,contact_85@mail.com,083-209-3895,1224,3.07
+86,Garcia Supplies Co.,contact_86@example.com,509-151-2348,1264,3.94
+87,Jones Supplies Co.,contact_87@supplier.com,(389) 270-8891,914,5.0
+88,Smith Supplies Co.,contact_88@mail.com,+91-376-046-3084,692,3.91
+89,Iyer Supplies Co.,contact_89@supplier.com,(171) 290-1691,944,4.05
+90,Gowda Supplies Co.,contact_90@mail.com,523-729-5067,683,3.44
+91,Sharma Supplies Co.,contact_91@mail.com,729-085-8600,1319,3.96
+92,Gupta Supplies Co.,contact_92@mail.com,+91-548-174-1959,689,4.86
+93,Nair Supplies Co.,contact_93@example.com,+91-731-411-5983,396,4.1
+94,Davis Supplies Co.,contact_94@supplier.com,565-730-6251,1162,5.0
+95,Gowda Supplies Co.,contact_95@mail.com,805-544-0941,839,4.88
+96, patel supplies co.  ,contact_96@mail.com,(623) 223-4037,878,3.94
+97,Taylor Supplies Co.,contact_97@supplier.com,968-493-7866,823,3.93
+98, TAYLOR SUPPLIES CO. ,contact_98@supplier.com,+91-439-099-6004,1153,5.0
+99,Gupta Supplies Co.,contact_99@example.com,+91-852-265-8549,49,4.1
+100,Verma Supplies Co.,contact_100@mail.com,606-285-8463,789,4.99
+101,Brown Supplies Co.,contact_101@supplier.com,606-741-4515,293,5.0
+102, iyer supplies co. ,contact_102@supplier.com,(500) 929-9231,536,3.86
+103,Iyer Supplies Co.,contact_103@supplier.com,+91-896-652-5778,311,4.25
+104,  GARCIA SUPPLIES CO. ,contact_104@supplier.com,002-297-9011,537,4.69
+105,Khan Supplies Co.,contact_105@supplier.com,(250) 104-6790,639,4.54
+106,Singh Supplies Co.,contact_106@example.com,(649) 026-9064,234,4.53
+107,Williams Supplies Co.,contact_107@mail.com,+91-000-824-9858,1233,3.07
+108,Khan Supplies Co.,contact_108@supplier.com,(770) 858-2258,605,3.41
+109, BROWN SUPPLIES CO. ,contact_109@mail.com,(622) 182-4871,94,3.65
+110,Williams Supplies Co.,contact_110@mail.com,217-558-7338,327,4.85
+111,Wilson Supplies Co.,contact_111@supplier.com,(011) 539-2225,225,3.14
+112,PATEL SUPPLIES CO.,contact_112@supplier.com,763-391-0817,967,5.0
+113,Singh Supplies Co.,contact_113@supplier.com,(837) 899-4693,890,4.55
+114,Johnson Supplies Co.,contact_114@example.com,024-268-5906,11,4.81
+115, gupta supplies co. ,contact_115@mail.com,(249) 394-4599,1353,3.35
+116,Singh Supplies Co.,contact_116@supplier.com,+91-577-871-9091,1036,4.05
+117,Nair Supplies Co.,contact_117@example.com,(129) 610-5825,35,4.21
+118,Iyer Supplies Co.,contact_118@supplier.com,204-936-5964,447,4.18
+119, williams supplies co. ,contact_119@supplier.com,+91-366-573-9430,1476,4.21
+120,Reddy Supplies Co.,contact_120@mail.com,(704) 554-2471,1244,3.81
+121,  WILSON SUPPLIES CO. ,,+91-587-776-7511,441,4.09
+122,Iyer Supplies Co.,contact_122@supplier.com,(705) 539-2202,653,4.72
+123,Patel Supplies Co.,contact_123@mail.com,342-542-5571,595,3.18
+124,  jones supplies co.  ,contact_124@mail.com,(036) 922-4492,229,5.0
+125,Iyer Supplies Co.,contact_125@example.com,+91-832-198-3267,344,4.69
+126,Nair Supplies Co.,contact_126@example.com,+91-164-424-1350,1104,3.32
+127,Smith Supplies Co.,contact_127@supplier.com,+91-935-816-5176,1377,4.27
+128,Sharma Supplies Co.,contact_128@mail.com,(446) 888-5952,1420,4.63
+129,Reddy Supplies Co.,contact_129@mail.com,(063) 075-5101,1314,3.14
+130,Miller Supplies Co.,contact_130@example.com,(310) 675-3527,1479,4.03
+131,Gowda Supplies Co.,contact_131@mail.com,914-051-3597,989,3.95
+132,Miller Supplies Co.,contact_132@supplier.com,753-779-0336,1152,3.55
+133,Reddy Supplies Co.,contact_133@mail.com,(674) 678-2234,909,4.06
+134,Taylor Supplies Co.,contact_134@mail.com,906-874-3646,1383,3.58
+135, garcia supplies co.  ,contact_135@mail.com,009-211-6913,527,4.96
+136,Singh Supplies Co.,contact_136@example.com,(157) 934-3248,1337,3.56
+137,jones supplies co.,contact_137@mail.com,+91-777-767-7796,75,4.55
+138,Gowda Supplies Co.,contact_138@example.com,(033) 495-3157,196,2.84
+139,Reddy Supplies Co.,contact_139@example.com,+91-765-164-5977,29,3.89
+140,  davis supplies co.  ,contact_140@mail.com,(260) 069-8694,706,4.01
+141,Taylor Supplies Co.,contact_141@supplier.com,718-581-2709,1021,3.86
+142,Jones Supplies Co.,contact_142@example.com,(660) 873-9418,16,3.72
+143,Iyer Supplies Co.,contact_143@supplier.com,526-821-6638,1447,3.53
+144,Gupta Supplies Co.,contact_144@example.com,+91-700-452-8953,805,4.53
+145,Smith Supplies Co.,contact_145@mail.com,(678) 557-4225,1429,4.7
+146,Nair Supplies Co.,,(155) 767-8529,940,3.94
+147,Verma Supplies Co.,contact_147@example.com,(204) 388-4936,967,3.23
+148,Williams Supplies Co.,contact_148@mail.com,(539) 103-3053,1101,5.0
+149,Nair Supplies Co.,contact_149@example.com,+91-000-797-1677,229,3.38
+150,Reddy Supplies Co.,contact_150@mail.com,+91-964-086-1510,1509,2.98
+151,Jones Supplies Co.,contact_151@example.com,+91-611-446-0723,1321,2.59
+152,Brown Supplies Co.,contact_152@supplier.com,+91-839-463-0838,715,4.07
+153,Wilson Supplies Co.,contact_153@mail.com,(502) 180-8877,984,3.85
+154,Khan Supplies Co.,contact_154@mail.com,+91-079-260-0944,573,4.72
+155,Garcia Supplies Co.,contact_155@example.com,+91-767-551-5425,615,4.43
+156,Gowda Supplies Co.,contact_156@mail.com,+91-780-227-0421,326,4.2
+157,Singh Supplies Co.,contact_157@example.com,(726) 052-7515,1387,3.81
+158,Miller Supplies Co.,contact_158@mail.com,+91-642-335-9039,875,4.78
+159,REDDY SUPPLIES CO.,contact_159@mail.com,390-836-2927,359,5.0
+160,Gupta Supplies Co.,contact_160@supplier.com,709-170-7713,324,4.71
+161,Taylor Supplies Co.,contact_161@supplier.com,(587) 768-1297,1350,3.68
+162,Taylor Supplies Co.,contact_162@example.com,+91-598-937-9227,165,4.55
+163,Johnson Supplies Co.,contact_163@supplier.com,+91-429-028-4916,798,3.72
+164,Singh Supplies Co.,contact_164@mail.com,136-366-0581,455,3.23
+165,Garcia Supplies Co.,contact_165@supplier.com,294-830-3540,1177,3.37
+166,Brown Supplies Co.,contact_166@mail.com,(359) 938-4789,1151,3.75
+167,Brown Supplies Co.,contact_167@supplier.com,+91-450-631-4257,193,4.07
+168,VERMA SUPPLIES CO.,contact_168@mail.com,+91-627-198-3076,627,5.0
+169,Reddy Supplies Co.,contact_169@mail.com,494-647-5481,530,3.38
+170,Nair Supplies Co.,contact_170@supplier.com,072-697-5986,1034,4.93
+171,Nair Supplies Co.,contact_171@example.com,+91-947-163-8065,92,3.78
+172,Nair Supplies Co.,contact_172@mail.com,+91-740-089-5940,139,2.59
+173,MILLER SUPPLIES CO.,contact_173@supplier.com,+91-552-700-5905,481,3.65
+174,SMITH SUPPLIES CO.,contact_174@mail.com,(052) 750-4725,449,4.82
+175,BROWN SUPPLIES CO.,contact_175@supplier.com,459-068-1949,1357,4.24
+176,Nair Supplies Co.,contact_176@mail.com,355-113-0866,869,4.28
+177,Johnson Supplies Co.,,(220) 223-3297,340,4.93
+178,Gupta Supplies Co.,contact_178@example.com,(706) 102-3594,1076,3.27
+179,Sharma Supplies Co.,contact_179@mail.com,(373) 912-5778,466,3.26
+180,Reddy Supplies Co.,contact_180@mail.com,+91-617-672-6982,718,2.42
+181,GARCIA SUPPLIES CO.,contact_181@supplier.com,+91-951-144-6164,799,4.61
+182, SINGH SUPPLIES CO.  ,contact_182@example.com,+91-579-365-9179,475,4.39
+183,Wilson Supplies Co.,contact_183@mail.com,849-357-2903,401,4.51
+184,Garcia Supplies Co.,contact_184@example.com,308-245-7525,1463,3.17
+185,Singh Supplies Co.,contact_185@mail.com,035-692-8601,605,2.88
+186,Wilson Supplies Co.,contact_186@example.com,(088) 692-4368,932,3.08
+187,Brown Supplies Co.,contact_187@mail.com,178-998-9688,997,3.35
+188,Nair Supplies Co.,contact_188@example.com,(231) 924-4566,922,5.0
+189,Reddy Supplies Co.,contact_189@supplier.com,+91-018-915-0212,821,4.7
+190,GARCIA SUPPLIES CO.,contact_190@example.com,+91-495-893-6519,657,3.68
+191,  davis supplies co. ,contact_191@example.com,+91-766-700-7347,598,4.21
+192,Taylor Supplies Co.,contact_192@mail.com,493-546-9634,1177,3.53
+193,Wilson Supplies Co.,contact_193@supplier.com,233-294-4633,514,4.25
+194,Williams Supplies Co.,contact_194@example.com,(853) 151-4532,1030,3.2
+195,  taylor supplies co.  ,contact_195@supplier.com,+91-615-353-3386,500,4.53
+196,Miller Supplies Co.,contact_196@supplier.com,+91-225-538-3831,717,3.41
+197,WILLIAMS SUPPLIES CO.,contact_197@example.com,(143) 645-9319,1142,4.56
+198, verma supplies co.  ,contact_198@mail.com,+91-896-329-2842,601,3.7
+199,  taylor supplies co. ,contact_199@mail.com,413-911-7064,666,3.45
+200,Reddy Supplies Co.,,706-436-9100,468,5.0
+201,Wilson Supplies Co.,contact_201@example.com,+91-049-619-7329,161,4.12
+202,REDDY SUPPLIES CO.,contact_202@example.com,+91-712-290-5101,270,3.77
+203, WILSON SUPPLIES CO. ,contact_203@example.com,+91-535-899-7078,1080,4.53
+204,Reddy Supplies Co.,contact_204@example.com,594-558-3181,228,3.06
+205,Reddy Supplies Co.,contact_205@supplier.com,981-789-8981,849,4.77
+206,Singh Supplies Co.,contact_206@example.com,361-023-7518,149,3.9
+207,Johnson Supplies Co.,contact_207@example.com,(143) 674-9417,1070,4.42
+208,Wilson Supplies Co.,contact_208@example.com,(195) 753-3537,1168,2.92
+209,Taylor Supplies Co.,contact_209@mail.com,+91-803-315-2643,632,3.73
+210,BROWN SUPPLIES CO.,contact_210@example.com,+91-472-650-6608,1509,4.0
+211,Williams Supplies Co.,contact_211@example.com,+91-514-367-0420,413,4.72
+212,Verma Supplies Co.,contact_212@supplier.com,(256) 732-4858,520,4.48
+213,  JOHNSON SUPPLIES CO.  ,contact_213@supplier.com,+91-514-876-0366,1368,3.73
+214,Jones Supplies Co.,contact_214@example.com,+91-575-923-2094,387,4.22
+215,jones supplies co.,contact_215@supplier.com,(001) 357-2022,1497,4.88
+216, wilson supplies co.  ,,433-863-2525,275,3.86
+217,Miller Supplies Co.,contact_217@mail.com,+91-853-452-7379,353,3.78
+218,Verma Supplies Co.,contact_218@supplier.com,+91-929-683-7262,1090,2.68
+219, williams supplies co.  ,contact_219@example.com,+91-699-512-5350,1103,3.8
+220,Brown Supplies Co.,contact_220@mail.com,(902) 773-5766,598,2.78
+221,SHARMA SUPPLIES CO.,contact_221@mail.com,+91-389-524-4478,1226,3.92
+222,Patel Supplies Co.,contact_222@supplier.com,+91-855-835-3069,558,4.69
+223,Wilson Supplies Co.,contact_223@supplier.com,+91-586-618-9852,113,2.52
+224,Khan Supplies Co.,contact_224@supplier.com,032-023-7825,1115,4.86
+225,  SHARMA SUPPLIES CO.  ,contact_225@supplier.com,(945) 395-6896,141,3.77
+226,Smith Supplies Co.,contact_226@example.com,(501) 089-9861,1313,3.98
+227,Reddy Supplies Co.,,530-041-3035,730,3.65
+228,Gowda Supplies Co.,contact_228@supplier.com,930-618-2772,589,2.8
+229,Brown Supplies Co.,contact_229@mail.com,(313) 812-3406,411,3.45
+230,Sharma Supplies Co.,contact_230@mail.com,(968) 351-3194,1509,5.0
+231,Jones Supplies Co.,contact_231@supplier.com,+91-609-969-5577,1408,3.23
+232,nair supplies co.,contact_232@mail.com,+91-524-148-9094,1176,2.89
+233, johnson supplies co.  ,contact_233@mail.com,+91-568-546-0413,751,4.1
+234,Johnson Supplies Co.,contact_234@mail.com,+91-645-126-1549,627,3.94
+235,johnson supplies co.,contact_235@example.com,(093) 130-1751,1343,3.77
+236,Singh Supplies Co.,,598-684-6626,1393,4.01
+237,Nair Supplies Co.,contact_237@supplier.com,(089) 546-4949,995,4.45
+238,Jones Supplies Co.,contact_238@example.com,(696) 229-2552,703,3.59
+239,Verma Supplies Co.,contact_239@supplier.com,+91-277-693-3242,462,4.14
+240,Smith Supplies Co.,contact_240@supplier.com,762-848-6651,12,4.72
+241,Jones Supplies Co.,contact_241@supplier.com,(857) 040-9770,1180,3.3
+242,Nair Supplies Co.,contact_242@example.com,818-098-3865,477,2.37
+243,Khan Supplies Co.,contact_243@supplier.com,(481) 182-7873,939,4.47
+244,Patel Supplies Co.,contact_244@mail.com,+91-038-129-7576,401,5.0
+245,Davis Supplies Co.,contact_245@supplier.com,483-511-1961,808,3.99
+246,Davis Supplies Co.,contact_246@supplier.com,(186) 226-4957,177,4.14
+247,Smith Supplies Co.,contact_247@mail.com,+91-802-656-7521,1365,3.79
+248,Williams Supplies Co.,contact_248@example.com,602-304-9212,57,5.0
+249, johnson supplies co. ,contact_249@supplier.com,(756) 552-7665,448,3.95
+250,Khan Supplies Co.,contact_250@mail.com,(497) 488-0562,203,3.87
+251,Garcia Supplies Co.,,661-604-8661,738,4.64
+252, GUPTA SUPPLIES CO. ,contact_252@mail.com,(727) 296-1358,202,3.66
+253,Smith Supplies Co.,contact_253@supplier.com,(484) 970-6345,1354,3.1
+254,Johnson Supplies Co.,contact_254@mail.com,+91-408-189-1858,363,4.62
+255,TAYLOR SUPPLIES CO.,contact_255@supplier.com,(551) 726-4207,892,3.59
+256,Davis Supplies Co.,contact_256@example.com,210-372-0380,454,3.32
+257,Singh Supplies Co.,contact_257@supplier.com,181-262-8528,356,5.0
+258,smith supplies co.,contact_258@example.com,(092) 017-6118,216,3.87
+259,Gowda Supplies Co.,contact_259@supplier.com,(549) 586-9983,972,4.35
+260,Reddy Supplies Co.,contact_260@example.com,173-837-8893,555,4.02
+261,Gupta Supplies Co.,contact_261@supplier.com,+91-028-346-4311,887,3.38
+262,WILLIAMS SUPPLIES CO.,contact_262@supplier.com,(399) 872-8424,23,4.48
+263, smith supplies co. ,contact_263@mail.com,+91-937-497-8361,155,4.22
+264, taylor supplies co. ,contact_264@example.com,576-676-4692,1210,3.54
+265,Garcia Supplies Co.,contact_265@example.com,+91-468-136-0189,1509,4.3
+266,Khan Supplies Co.,contact_266@example.com,696-529-2153,749,3.64
+267,williams supplies co.,contact_267@mail.com,425-278-3862,805,3.23
+268,Patel Supplies Co.,contact_268@mail.com,602-536-2085,134,3.16
+269,Nair Supplies Co.,contact_269@mail.com,(727) 132-9069,321,4.19
+270,Garcia Supplies Co.,contact_270@example.com,+91-138-571-6586,390,3.73
+271,Johnson Supplies Co.,contact_271@supplier.com,(079) 212-5294,434,5.0
+272,Smith Supplies Co.,contact_272@supplier.com,+91-576-723-5680,1046,3.97
+273,Jones Supplies Co.,contact_273@mail.com,+91-775-322-5760,873,3.45
+274,Johnson Supplies Co.,contact_274@supplier.com,(566) 894-0134,1149,4.11
+275,Khan Supplies Co.,contact_275@example.com,(802) 423-2307,1103,3.09
+276, khan supplies co. ,contact_276@mail.com,(361) 151-5136,858,3.94
+277,Smith Supplies Co.,contact_277@supplier.com,(728) 177-3001,51,4.22
+278, SHARMA SUPPLIES CO. ,contact_278@example.com,+91-811-566-8575,176,4.14
+279,Reddy Supplies Co.,contact_279@supplier.com,104-873-4452,870,4.91
+280,Patel Supplies Co.,contact_280@supplier.com,(419) 009-6134,253,5.0
+281,Wilson Supplies Co.,contact_281@mail.com,+91-615-068-4432,966,4.47
+282,Gowda Supplies Co.,contact_282@mail.com,(847) 849-8183,1270,4.83
+283,Miller Supplies Co.,contact_283@supplier.com,555-165-0160,739,5.0
+284,Davis Supplies Co.,contact_284@example.com,(007) 331-0986,1130,3.3
+285,Gowda Supplies Co.,contact_285@mail.com,+91-351-619-7707,1217,4.09
+286,Davis Supplies Co.,contact_286@supplier.com,150-469-0165,1340,3.67
+287,Davis Supplies Co.,,291-932-6719,302,4.59
+288,khan supplies co.,contact_288@example.com,+91-675-590-3031,548,4.19
+289,Williams Supplies Co.,contact_289@mail.com,498-927-2537,716,3.43
+290, TAYLOR SUPPLIES CO.  ,contact_290@example.com,570-500-7625,779,4.01
+291,gupta supplies co.,contact_291@mail.com,+91-862-532-8910,268,4.73
+292,  patel supplies co. ,,(169) 056-8752,1194,3.09
+293,Gupta Supplies Co.,contact_293@example.com,762-812-1034,1010,3.44
+294,Gupta Supplies Co.,,+91-540-204-4579,551,3.34
+295,Taylor Supplies Co.,contact_295@supplier.com,(039) 086-6461,1479,4.23
+296,Williams Supplies Co.,contact_296@example.com,362-191-0455,1316,4.87
+297,Nair Supplies Co.,contact_297@mail.com,(830) 549-5215,1509,2.59
+298,Iyer Supplies Co.,contact_298@example.com,(066) 969-0368,1170,4.07
+299,Smith Supplies Co.,contact_299@supplier.com,(416) 906-5692,1449,3.35
+300,Davis Supplies Co.,contact_300@supplier.com,+91-261-088-6629,314,4.7
+301,Johnson Supplies Co.,contact_301@mail.com,(168) 035-6969,184,3.83
+302,Williams Supplies Co.,contact_302@mail.com,(134) 009-2927,713,4.09
+303,Iyer Supplies Co.,contact_303@supplier.com,801-913-1686,128,4.0
+304,  williams supplies co.  ,contact_304@mail.com,(590) 984-4587,1311,4.79
+305,Reddy Supplies Co.,contact_305@mail.com,(770) 074-8187,1277,5.0
+306,Gowda Supplies Co.,contact_306@mail.com,+91-830-041-7944,700,3.21
+307,Taylor Supplies Co.,contact_307@example.com,(167) 901-9341,386,3.33
+308,Wilson Supplies Co.,contact_308@supplier.com,(080) 313-7784,1254,4.23
+309,Gupta Supplies Co.,contact_309@mail.com,(629) 398-9901,271,3.43
+310,Smith Supplies Co.,contact_310@example.com,+91-421-092-0007,811,4.65
+311, singh supplies co. ,contact_311@mail.com,(206) 927-3345,415,4.77
+312,Jones Supplies Co.,contact_312@mail.com,(637) 500-8959,198,3.62
+313,Verma Supplies Co.,contact_313@supplier.com,(765) 368-9960,1347,3.47
+314,Singh Supplies Co.,contact_314@example.com,(983) 233-9109,1080,3.81
+315, DAVIS SUPPLIES CO. ,contact_315@supplier.com,+91-071-943-7198,831,4.07
+316,Iyer Supplies Co.,contact_316@supplier.com,+91-660-133-2671,1227,4.22
+317, NAIR SUPPLIES CO.  ,contact_317@example.com,+91-321-535-1354,628,2.42
+318,Sharma Supplies Co.,contact_318@example.com,276-253-4464,604,3.32
+319,  GARCIA SUPPLIES CO. ,contact_319@supplier.com,294-644-8250,1162,3.72
+320,  singh supplies co. ,contact_320@mail.com,947-485-7972,1446,3.44
+321,Singh Supplies Co.,contact_321@supplier.com,669-561-8990,1081,1.99
+322,Singh Supplies Co.,contact_322@supplier.com,022-063-9194,1010,2.68
+323,Singh Supplies Co.,contact_323@example.com,+91-583-142-1091,71,3.09
+324,jones supplies co.,contact_324@mail.com,+91-572-881-7943,911,3.92
+325,Patel Supplies Co.,contact_325@example.com,(943) 739-5145,594,3.69
+326, iyer supplies co.  ,contact_326@example.com,(416) 376-6809,1396,3.56
+327,Sharma Supplies Co.,contact_327@example.com,+91-555-596-9502,1509,4.56
+328,Gowda Supplies Co.,contact_328@supplier.com,+91-157-297-7475,514,4.56
+329,Singh Supplies Co.,contact_329@supplier.com,+91-486-701-7839,84,4.1
+330,Sharma Supplies Co.,contact_330@example.com,983-999-8618,994,4.08
+331,Taylor Supplies Co.,contact_331@example.com,+91-376-670-4110,1067,3.4
+332,Garcia Supplies Co.,,+91-413-221-5177,839,3.48
+333,Jones Supplies Co.,,496-301-9930,606,2.8
+334,Brown Supplies Co.,contact_334@mail.com,783-921-4296,810,3.82
+335,Davis Supplies Co.,contact_335@example.com,507-148-7184,133,4.55
+336,Davis Supplies Co.,contact_336@supplier.com,+91-952-297-9911,1419,4.95
+337,Wilson Supplies Co.,contact_337@example.com,(451) 469-9767,1509,3.83
+338,Patel Supplies Co.,contact_338@supplier.com,+91-844-938-4197,290,4.34
+339, brown supplies co.  ,contact_339@example.com,672-345-0394,376,2.0
+340,Khan Supplies Co.,contact_340@example.com,(640) 676-3749,769,3.7
+341,Miller Supplies Co.,contact_341@supplier.com,(894) 084-5357,467,3.68
+342,Wilson Supplies Co.,contact_342@mail.com,+91-241-169-9953,1237,5.0
+343,Williams Supplies Co.,contact_343@mail.com,(406) 787-4298,1172,4.28
+344,Wilson Supplies Co.,contact_344@supplier.com,+91-542-529-5317,471,4.35
+345,Williams Supplies Co.,,(386) 134-2841,149,4.31
+346,Nair Supplies Co.,contact_346@mail.com,(286) 183-8193,88,4.03
+347,Johnson Supplies Co.,contact_347@supplier.com,+91-419-069-0729,1348,5.0
+348,Nair Supplies Co.,contact_348@mail.com,+91-569-056-5308,1509,2.39
+349,Brown Supplies Co.,contact_349@example.com,(366) 107-7672,790,4.1
+350,Johnson Supplies Co.,contact_350@example.com,(167) 098-3325,1509,4.79
+351,Johnson Supplies Co.,contact_351@example.com,+91-051-816-0647,1106,2.68
+352,Singh Supplies Co.,contact_352@example.com,396-543-6440,1310,4.59
+353,Smith Supplies Co.,contact_353@example.com,+91-142-133-3326,1406,3.47
+354,Davis Supplies Co.,contact_354@mail.com,+91-843-114-6998,865,4.08
+355,Johnson Supplies Co.,contact_355@mail.com,+91-649-995-2470,1294,3.45
+356,Gupta Supplies Co.,contact_356@mail.com,064-408-0498,1316,4.67
+357,Iyer Supplies Co.,contact_357@example.com,+91-375-231-0700,1477,3.8
+358,Smith Supplies Co.,contact_358@supplier.com,399-580-6947,24,4.59
+359,Singh Supplies Co.,contact_359@supplier.com,633-558-4741,956,4.3
+360,Davis Supplies Co.,contact_360@supplier.com,582-002-9428,311,3.44
+361,Wilson Supplies Co.,contact_361@mail.com,+91-728-563-3147,1485,4.35
+362,Iyer Supplies Co.,contact_362@supplier.com,(665) 240-6801,1232,3.54
+363,Reddy Supplies Co.,contact_363@example.com,227-659-9380,664,4.04
+364,Miller Supplies Co.,contact_364@mail.com,(132) 046-1456,1509,3.79
+365,Garcia Supplies Co.,contact_365@mail.com,(063) 735-8437,706,4.63
+366,Davis Supplies Co.,contact_366@mail.com,+91-832-741-9821,1360,4.38
+367,SMITH SUPPLIES CO.,contact_367@supplier.com,+91-072-600-8725,422,3.98
+368,Reddy Supplies Co.,contact_368@mail.com,+91-230-400-9651,321,3.52
+369,Taylor Supplies Co.,contact_369@mail.com,+91-160-175-1631,587,3.11
+370,Singh Supplies Co.,contact_370@example.com,588-722-1436,947,4.09
+371,Johnson Supplies Co.,contact_371@supplier.com,381-563-5637,1187,3.56
+372,  DAVIS SUPPLIES CO. ,contact_372@supplier.com,+91-806-894-1956,1509,2.69
+373,Singh Supplies Co.,contact_373@example.com,+91-119-903-6826,849,3.07
+374,Jones Supplies Co.,contact_374@supplier.com,+91-661-515-9215,1319,5.0
+375,Nair Supplies Co.,contact_375@supplier.com,(141) 225-5922,42,3.54
+376,Wilson Supplies Co.,contact_376@mail.com,+91-067-139-6703,1309,4.76
+377,VERMA SUPPLIES CO.,contact_377@mail.com,524-982-4753,939,3.75
+378,Jones Supplies Co.,contact_378@supplier.com,+91-722-384-7527,387,4.87
+379,Taylor Supplies Co.,contact_379@example.com,(873) 503-7020,1162,4.82
+380,Jones Supplies Co.,contact_380@example.com,818-313-9562,1211,3.42
+381,Garcia Supplies Co.,contact_381@example.com,(297) 436-6884,910,2.61
+382,Wilson Supplies Co.,contact_382@supplier.com,790-875-2274,716,2.67
+383,Brown Supplies Co.,contact_383@mail.com,+91-964-799-3127,1509,3.43
+384,Gupta Supplies Co.,contact_384@supplier.com,+91-615-838-1186,554,5.0
+385,Khan Supplies Co.,contact_385@supplier.com,605-655-1538,1440,3.71
+386,sharma supplies co.,contact_386@supplier.com,+91-074-030-5146,800,4.1
+387,Davis Supplies Co.,contact_387@mail.com,+91-155-442-9916,426,4.91
+388,jones supplies co.,contact_388@example.com,+91-055-211-8464,1440,4.08
+389,Davis Supplies Co.,contact_389@example.com,(637) 996-9454,26,4.05
+390,Verma Supplies Co.,contact_390@example.com,+91-614-928-5926,1395,4.44
+391,Johnson Supplies Co.,contact_391@example.com,(327) 305-9046,385,4.2
+392,Garcia Supplies Co.,contact_392@example.com,513-102-2608,56,3.93
+393,Iyer Supplies Co.,contact_393@example.com,+91-532-211-9481,1277,3.49
+394,Gupta Supplies Co.,contact_394@mail.com,159-135-4050,634,4.05
+395,Johnson Supplies Co.,contact_395@example.com,294-949-5974,106,4.77
+396,Gupta Supplies Co.,contact_396@mail.com,+91-042-376-4155,1154,5.0
+397,  nair supplies co.  ,contact_397@example.com,(995) 877-0465,1509,4.2
+398,Wilson Supplies Co.,contact_398@supplier.com,+91-472-547-3791,670,4.53
+399,Nair Supplies Co.,contact_399@mail.com,+91-889-953-3545,376,4.19
+400,Sharma Supplies Co.,contact_400@mail.com,+91-668-755-4088,743,3.94
+401,Taylor Supplies Co.,contact_401@supplier.com,(879) 207-6496,967,4.36
+402,  GARCIA SUPPLIES CO.  ,contact_402@mail.com,+91-938-918-8406,308,4.83
+403,Brown Supplies Co.,contact_403@supplier.com,+91-993-852-5954,91,3.38
+404,Iyer Supplies Co.,contact_404@supplier.com,+91-199-161-5436,1417,2.98
+405,Williams Supplies Co.,contact_405@example.com,730-000-4382,802,3.63
+406,PATEL SUPPLIES CO.,contact_406@mail.com,(675) 907-9273,110,4.15
+407,jones supplies co.,contact_407@example.com,702-581-0923,585,4.61
+408,Gowda Supplies Co.,contact_408@mail.com,(429) 116-8916,340,3.31
+409,Davis Supplies Co.,contact_409@supplier.com,(662) 609-0418,979,2.26
+410,Gowda Supplies Co.,contact_410@example.com,+91-633-143-0725,356,3.64
+411,Smith Supplies Co.,contact_411@mail.com,(386) 892-0425,168,3.86
+412,Singh Supplies Co.,contact_412@example.com,+91-734-433-3334,557,3.19
+413,Wilson Supplies Co.,contact_413@example.com,118-151-4366,1476,3.47
+414,Miller Supplies Co.,contact_414@example.com,+91-594-028-0413,905,4.61
+415,Brown Supplies Co.,contact_415@example.com,029-692-3128,105,4.05
+416,Iyer Supplies Co.,contact_416@supplier.com,+91-241-366-2409,150,4.24
+417,DAVIS SUPPLIES CO.,contact_417@example.com,+91-990-498-0033,146,3.75
+418,Wilson Supplies Co.,,188-185-7931,716,3.47
+419,Smith Supplies Co.,contact_419@mail.com,180-622-1959,874,3.75
+420, sharma supplies co. ,contact_420@supplier.com,+91-193-988-5360,299,4.35
+421, TAYLOR SUPPLIES CO. ,contact_421@example.com,+91-347-145-4890,1191,2.96
+422,Verma Supplies Co.,contact_422@supplier.com,(212) 988-9123,646,5.0
+423,Johnson Supplies Co.,contact_423@example.com,+91-826-266-8158,723,4.4
+424,Wilson Supplies Co.,contact_424@mail.com,+91-114-999-7814,1072,3.62
+425,Reddy Supplies Co.,contact_425@example.com,(655) 622-9874,638,4.57
+426,Gupta Supplies Co.,contact_426@example.com,(590) 903-1619,239,4.86
+427,Taylor Supplies Co.,contact_427@mail.com,143-735-4171,1031,3.77
+428,Gupta Supplies Co.,contact_428@mail.com,(882) 378-2472,464,3.85
+429,Miller Supplies Co.,contact_429@supplier.com,679-219-6802,453,5.0
+430,Brown Supplies Co.,contact_430@mail.com,(420) 669-7494,784,5.0
+431,Khan Supplies Co.,contact_431@mail.com,409-450-6011,897,4.02
+432,patel supplies co.,contact_432@example.com,496-090-0510,371,3.19
+433,Singh Supplies Co.,,515-971-8790,487,3.67
+434, taylor supplies co. ,contact_434@example.com,(695) 555-9625,1235,4.72
+435,Khan Supplies Co.,contact_435@supplier.com,266-718-4894,165,3.28
+436,Khan Supplies Co.,contact_436@example.com,(683) 181-2912,1149,3.85
+437, sharma supplies co. ,contact_437@supplier.com,529-756-0221,1361,4.2
+438,Garcia Supplies Co.,contact_438@example.com,683-428-3401,192,3.35
+439,Reddy Supplies Co.,contact_439@example.com,(814) 725-3692,730,4.77
+440,smith supplies co.,contact_440@mail.com,598-902-1761,214,4.49
+441,Gupta Supplies Co.,contact_441@supplier.com,527-929-8042,574,5.0
+442,Reddy Supplies Co.,contact_442@supplier.com,591-856-4804,1352,4.55
+443,Williams Supplies Co.,contact_443@supplier.com,956-307-9326,957,3.33
+444,  wilson supplies co. ,contact_444@example.com,(175) 648-4420,381,4.37
+445,  williams supplies co. ,contact_445@example.com,(170) 642-6817,673,4.69
+446,Brown Supplies Co.,contact_446@example.com,821-644-9434,798,4.73
+447,williams supplies co.,,(353) 181-8958,239,3.46
+448,Garcia Supplies Co.,contact_448@mail.com,+91-820-024-2882,700,3.37
+449,Iyer Supplies Co.,contact_449@mail.com,241-568-5243,1106,3.2
+450,SMITH SUPPLIES CO.,contact_450@mail.com,(477) 507-7131,1387,5.0
+451,Khan Supplies Co.,contact_451@mail.com,+91-396-878-7161,505,4.44
+452,Reddy Supplies Co.,contact_452@example.com,+91-130-458-9710,202,3.43
+453,Gowda Supplies Co.,contact_453@example.com,+91-163-946-2916,920,4.09
+454,Johnson Supplies Co.,contact_454@mail.com,+91-400-840-6809,37,3.91
+455,Khan Supplies Co.,contact_455@example.com,324-671-6067,644,3.32
+456,Brown Supplies Co.,contact_456@mail.com,(180) 502-5274,1426,4.03
+457,Nair Supplies Co.,contact_457@example.com,(138) 399-7490,765,4.13
+458,  garcia supplies co.  ,contact_458@example.com,+91-629-720-4130,706,5.0
+459,gupta supplies co.,contact_459@supplier.com,857-381-8452,1200,3.54
+460,Khan Supplies Co.,contact_460@mail.com,(356) 060-4519,545,2.8
+461,Nair Supplies Co.,,(895) 697-9073,1491,3.27
+462,WILLIAMS SUPPLIES CO.,contact_462@mail.com,(975) 831-1498,1225,3.38
+463,Patel Supplies Co.,contact_463@example.com,(273) 595-2420,540,3.7
+464,Singh Supplies Co.,contact_464@example.com,(636) 244-1913,1017,3.27
+465,Johnson Supplies Co.,contact_465@mail.com,+91-335-156-9271,394,4.58
+466,Gupta Supplies Co.,contact_466@supplier.com,(741) 615-9282,833,3.22
+467,Smith Supplies Co.,contact_467@mail.com,(246) 768-4925,1066,4.01
+468,Jones Supplies Co.,contact_468@supplier.com,+91-431-643-7882,597,5.0
+469,Reddy Supplies Co.,contact_469@example.com,+91-244-910-7200,393,4.39
+470,Miller Supplies Co.,contact_470@supplier.com,+91-155-231-1606,700,4.32
+471,Nair Supplies Co.,contact_471@supplier.com,(052) 751-7477,441,5.0
+472,Sharma Supplies Co.,contact_472@example.com,517-557-0187,918,4.87
+473,taylor supplies co.,contact_473@supplier.com,+91-664-159-2391,320,4.4
+474,Verma Supplies Co.,contact_474@example.com,(177) 954-7334,553,3.78
+475,Davis Supplies Co.,contact_475@supplier.com,001-769-8416,1239,3.98
+476,Verma Supplies Co.,contact_476@supplier.com,766-415-3918,1095,3.95
+477,Johnson Supplies Co.,contact_477@example.com,+91-654-299-3272,568,3.72
+478,Reddy Supplies Co.,contact_478@example.com,666-619-2982,919,4.15
+479,  KHAN SUPPLIES CO.  ,contact_479@mail.com,(189) 838-2667,236,4.25
+480,Sharma Supplies Co.,contact_480@mail.com,(932) 240-9252,1305,3.13
+481,Miller Supplies Co.,contact_481@supplier.com,+91-481-155-7181,987,5.0
+482,Sharma Supplies Co.,contact_482@supplier.com,+91-091-674-5057,1186,4.29
+483,Sharma Supplies Co.,contact_483@supplier.com,+91-203-074-0789,1215,3.82
+484,Smith Supplies Co.,contact_484@mail.com,+91-187-621-6453,1033,4.15
+485,Williams Supplies Co.,contact_485@example.com,(182) 671-5762,60,4.65
+486,Gowda Supplies Co.,contact_486@mail.com,(057) 547-1003,893,2.97
+487,Sharma Supplies Co.,contact_487@example.com,(580) 049-4495,225,3.93
+488,Wilson Supplies Co.,contact_488@supplier.com,(728) 038-7980,700,3.17
+489, WILSON SUPPLIES CO. ,contact_489@mail.com,(829) 800-8536,582,5.0
+490,Johnson Supplies Co.,,496-770-7537,1311,4.1
+491,Gupta Supplies Co.,contact_491@supplier.com,(235) 633-6570,1509,3.18
+492,Khan Supplies Co.,contact_492@mail.com,(966) 669-9788,169,5.0
+493,Patel Supplies Co.,contact_493@mail.com,+91-166-387-0117,1086,3.62
+494,Taylor Supplies Co.,contact_494@example.com,(039) 486-7864,1373,3.85
+495,Garcia Supplies Co.,contact_495@example.com,+91-495-482-2665,1466,3.9
+496, KHAN SUPPLIES CO.  ,contact_496@mail.com,(264) 615-7030,14,3.41
+497,Davis Supplies Co.,contact_497@mail.com,+91-097-690-1302,164,4.17
+498,Patel Supplies Co.,contact_498@supplier.com,+91-777-554-8396,1444,2.45
+499,Johnson Supplies Co.,contact_499@supplier.com,+91-086-986-1593,757,4.76
+500,Reddy Supplies Co.,contact_500@example.com,215-758-4178,1052,3.21
+477,Johnson Supplies Co.,contact_477@example.com,+91-654-299-3272,568,3.72
+176,Nair Supplies Co.,contact_176@mail.com,355-113-0866,869,4.28
+425,Reddy Supplies Co.,contact_425@example.com,(655) 622-9874,638,4.57
+188,Nair Supplies Co.,contact_188@example.com,(231) 924-4566,922,5.0
+116,Singh Supplies Co.,contact_116@supplier.com,+91-577-871-9091,1036,4.05
+183,Wilson Supplies Co.,contact_183@mail.com,849-357-2903,401,4.51
+62,DAVIS SUPPLIES CO.,contact_62@example.com,(352) 384-6914,267,4.78
+244,Patel Supplies Co.,contact_244@mail.com,+91-038-129-7576,401,5.0
+71,Khan Supplies Co.,contact_71@mail.com,007-240-4572,357,4.14
+406,PATEL SUPPLIES CO.,contact_406@mail.com,(675) 907-9273,110,4.15
